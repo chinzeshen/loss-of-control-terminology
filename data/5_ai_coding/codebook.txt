@@ -1,0 +1,17 @@
+Appendix C
+The dimensions of loss of control and what they mean - for Claude also
+
+
+Each column to be coded has X vs Y stated in the column header. Let's use a 5 to -5 grade, where 5 is fully X and -5 is fully Y, and N/A is where it's not applicable.
+
+
+Dimensions:
+* Severe vs not severe
+* Irreversible vs reversible (maybe similar to persistent vs not persistent)
+* Model-centric vs system-centric: What I meant was that model-centric means you're looking at it from the perspective of the AI: did you lose control of the AI? That would also include the question of whether you lost control over the AI system. System-centric, for me here, means something more about the systems that you actually care about. That would be kind of the cybersecurity view: if you're trying to protect the system, you want to control the system, and the AI might be an adversary to the system. It's the view where you're not trying to control the AI, but you're trying to control whatever domain that you are in control of, and you are protecting and controlling that system from an AI adversary or anything else.
+* One-off event vs systemic/structural impact
+* Concrete vs abstract
+* Real-world measurement vs benchmark measurements
+* Fast vs slow
+* Done by AIs themselves vs done by humans misusing AIs (sometimes called misalignment vs misuse)
+* Capabilities vs propensities (propensities would include intent/goals)

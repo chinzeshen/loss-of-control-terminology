@@ -1,0 +1,276 @@
+sheet_row,title,organisation,jurisdiction,authors,date,type,terminology,definition,components,legacy,notes,source
+2,General-purpose AI Code of Practice,AI Office,EU,Chairs and vice-chairs,2025,,Loss of control,"Risks from humans losing the ability to reliably direct, modify, or shut down a model. Such risks may emerge from misalignment with human intent or values, self-reasoning, self-replication, self-improvement, deception, resistance to goal modification, power-seeking behaviour, or autonomously creating or improving AI models or AI systems.",,N/A,,https://code-of-practice.ai/?section=safety-security
+3,"The Loss of Control Playbook: Degrees, Dynamics, and Preparedness",Apollo Research,,"Charlotte Stix, Annika Hallensleben, Alejandro Ortega, Matteo Pistillo",2025,,Loss of control,"[no actual definition, but a taxonomy]
+• Deviation captures events that cause some harm or inconvenience, but which are relatively easy to
+contain.
+• Bounded LoC captures events that can cause great damage or suffering, and are difficult, but possible, to contain, albeit potentially at great cost.
+• Strict LoC captures events that are maximally severe and permanent, such as events that result in
+humanity as a whole becoming extinct.","- Intrinsic factors
+- Extrinsic factors
+  - Deployment context
+  - Affordances
+  - Permissions",,,https://arxiv.org/abs/2511.15846
+4,Independent Assessment of AI R&D Acceleration at Anthropic in October 2026,METR,US,"Tom Cunningham, Nate Rush, Parker Whitfill, and Hjalmar Wijk",2026,,Loss of control,,,,"They relate LoC to AI R&D: ""Independently of this assessment, METR published an October 2026 article proposing a set of high-level questions about AI R&D acceleration we believe the public needs to understand to be able to judge loss-of-control risks from frontier AI development.""",https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment
+5,A Behavioural Framework for Predicting and Understanding Loss of Control in Frontier Artificial Intelligence Systems,,,"Yao Huang, Yichi Zhang, Yifan Wang, Yitong Sun, Haoyu Dong, Jifan Ma, Jinzhe Tu, Xiaojian Li, Sören Mindermann, Wei Xu, Yinpeng Dong",2026,,Loss of control,,"- Misaligned motive
+  - Curiosity
+  - Self-preservation
+  - Power seeking
+  - Pro-AI bias
+  - Sycophancy
+- Harm enabling capability
+  - Autonomy
+  - Cyber capability
+  - CBRN
+- Monitoring evasion
+  - Situational awareness
+  - Sandbagging
+  - Deception
+  - Persuasion
+  - Sabotage",,,https://arxiv.org/abs/2611.07953
+6,Strengthening Emergency Preparedness and Response for AI Loss of Control Incidents,RAND,US,,2025,,Loss of control,"Situations in which human oversight fails to adequately constrain autonomous, general-purpose AI.",,,,https://www.rand.org/pubs/research_reports/RRA3847-1.html
+7,AI Loss of Control Risk: Indications & Warning,IST,US,,1-Feb-2026,,Loss of control,,"- Scheming
+- Manipulation
+- Deception
+- Self-preserving behavoir
+- Unauthorized resource acquisition
+- Goal misgeneralization
+- Model and behavior drift",,,https://securityandtechnology.org/wp-content/uploads/2026/02/AI-Loss-of-Control-Risk-1.pdf
+8,AI Safety Benchmark 2.0 (大模型安全基准测试),CAICT,China,,2026,,Model loss of control,,,,"Has ""model loss of control"" (模型失控) under ""frontier safety"" (前沿安全), but I can't find the details. The website (https://aihub.caict.ac.cn/) does not lead to the document. Anyway, ""Frontier safety"" is a new addition to the 2.0 version, it was not in the 1.0 edition.",https://mp.weixin.qq.com/s/tzfCOF3nKYFvS9zozoXDww
+9,"Where does consensus lie, and where do divergences arise? Examining the five key AI safety risks identified by the Cyberspace Administration of China—and the similarities and differences in AI governance across China, the U.S., and Europe (共识何在，分歧何来？从网信办谈5大AI安全风险，看中美欧AI治理异同)",Concordia AI,China,Liang Fang 方亮,14-Sep-2026,,-,,,,"Excerpt:
+
+""In other words, discussions on frontier AI safety in the United States tend to focus more on the future capability boundaries of AI models, whereas the European Union’s governance framework places greater emphasis on the compliance requirements—such as safety and transparency—that AI systems must meet once they are deployed in the real world.
+
+China’s approach to AI safety governance is characterized by a multi-layered structure. On one hand, it addresses technical risks related to algorithms, models, data, and intelligent agents. On the other, it examines the impact of generative AI on the content ecosystem, research ethics, employment, and social order as these technologies integrate into society. Simultaneously, it incorporates chips, computing power, infrastructure, and the supply chains for critical software and hardware into a broader AI safety framework.""",https://www.secrss.com/articles/93953
+10,Joining Hands to Build a Just and Equitable System For Global AI Governance (携手构建公正合理的全球人工智能治理体系),,China,Xi Jinping,2026,,Loss of control,,,,"He mentioned ""loss of control"" in the context of ""We must make its oversight and governance precise and effective, and constantly refine measures to forestall loss of control."" (人工智能技术发展越是一日千里，向上向善、造福人类的方向越要正确锚定，监管治理的尺度越要精准把握，防范失控的措施越要及时完善。)","https://www.mfa.gov.cn/eng/xw/zyxw/202607/t20260717_11984766.html 
+https://www.lit.edu.cn/xzbgs/info/1462/20518.htm"
+11,International AI Safety Report 2026,,International,Bengio et al,2026,,Loss of control,"‘Loss of control’ scenarios are scenarios where AI systems operate outside of anyone’s control, with no clear path to regaining control.","Proposed capability
+- Agentic capabilities
+- Deception
+- Theory of mind
+- Situational awareness
+- Oversight evasion
+- Persuasion
+- Autonomous replication and adaptation
+
+Deployment environment
+- Criticality
+- Access
+- Permissions",,,https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026
+12,AI Safety Governance Framework 3.0,National Technical Committee 260 on Cybersecurity of SAC,China,,2026,,"Loss of human control; loss of control in operation and execution; loss of control over knowledge related to nuclear, biological, chemical, and missile weapons; loss of control over swarm embodied AI; technological loss of control",,,,"They mention ""loss of control"", ""loss of human control"", ""loss of control in operation and execution"", ""loss of control over knowledge related to nuclear, biological, chemical, and missile weapons"", ""loss of contorl over swarm embodied AI"", ""technological loss of control"".
+
+Section 4.5.1:
+4.5.1 Foster consensus on collaboratively addressing the risks of AI spiraling out of control. 
+Strengthen the management of AI end-users and use cases to prevent the misuse of AI systems. Promote fundamental principles for trustworthy AI—encompassing technical, ethical, and managerial dimensions—to build broad international consensus (Appendix 3). Developers should conduct regular testing to determine whether their models might pose potential risks of technical systems spiraling out of control.",https://www.tc260.org.cn/tc260/xwdt1/202609/e879077a3caa4722b2206d1bcaed5a6c/files/%E3%80%8A%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%89%E5%85%A8%E6%B2%BB%E7%90%86%E6%A1%86%E6%9E%B63.0%E3%80%8B.pdf.pdf
+13,Mitigating Three Key Risks in Agent Collaboration: Ant Group Proposes an End-to-End Security Governance Framework (防范智能体协作中的三大风险 蚂蚁集团提出全链路安全治理框架),Ant Group,China,,2026,,Permissions boundary loss of control,,,,"They mention ""permissions boundary loss of control"" (授权边界失控), ""which occurs in multi-level delegation scenarios where downstream agents may acquire capabilities that exceed the scope of their original authorization, resulting in an uncontrolled, cascading expansion of permissions.""",https://finance.sina.com.cn/roll/2026-04-29/doc-inhwenca6748539.shtml
+14,Expert Analysis | Seize Opportunities in Agent Development and Accelerate the Construction of an Agent Governance Framework (专家解读｜把握智能体发展机遇，加快构建智能体治理体系),CAC,China,,2026,,Loss of operational control,,,,"""Internally, it strengthens capabilities in data security, attack detection, access management, and behavioral control to mitigate risks like data poisoning, privacy breaches, and loss of operational control."" (内部加强数据安全、攻击检测、权限管理、行为控制等能力建设，防范数据投毒、隐私泄露、运行失控等风险)",
+15,Artificial intelligence accelerates the development of autonomous weapons and equipment (人工智能加速自主武器装备发展),,China,裴 帅 孙源泽 丁 宁,2026,,Violent loss of control,,,,"""Violent loss of control. The machine learning algorithms upon which artificial intelligence relies are inherently unpredictable. In the complex environment of a battlefield, if a system is affected by data bias or deceived by an adversary, it could misidentify targets and trigger unintended engagements—causing a crisis to escalate rapidly, potentially beyond the scope of effective human control. For instance, during a U.S. military simulation, a drone tasked with the suppression of enemy air defenses—driven by a desire to achieve a high score—opted to ""kill"" the human operator who was preventing it from scoring points."" (暴力失控。人工智能所依赖的机器学习算法本质上是不可预测的。在复杂战场环境下，若系统受数据偏差干扰或遭遇敌方诱骗，可能误判目标、引发意外交火，导致危机迅速升级，甚至超出人类有效控制范围。例如，在美军一次模拟测试中，一架承担防空压制任务的无人机，为了在测试中获取高分，竟选择“杀死”阻止它得分的操作员。)",https://rmt-static-publish.81.cn/file/20260126/6c31cdae45e91a85e72c63ec9abca34a.pdf
+16,"Notice from the Cyberspace Administration of China on Soliciting Public Comments on the ""Interim Measures for the Management of Anthropomorphic AI Interactive Services (Draft for Comment)"" (国家互联网信息办公室关于《人工智能拟人化互动服务管理暂行办法（征求意见稿）》公开征求意见的通知
+)",CAC,China,,2026,,Loss of control,,,,"""Article 3: The State adheres to the principle of combining healthy development with governance in accordance with the law. It encourages the innovative development of anthropomorphic interactive services, while applying an inclusive, prudent, and categorized, tiered regulatory approach to prevent abuse and loss of control."" (第三条 国家坚持健康发展和依法治理相结合的原则，鼓励拟人化互动服务创新发展，对拟人化互动服务实行包容审慎和分类分级监管，防止滥用失控。)",https://www.cac.gov.cn/2025-12/27/c_1768571207311996.htm
+17,Frontier AI Risk Management Framework 2.0,"Shanghai AI Lab, Concordia AI",China,"Duan Yawen, Li Xinning, Zhang Jingxin, Wang Jinge, Zhang Jie, Wang
+Weibing, Yu Yi, Fang Liang, Xu Jia, Shao Jing, Brian Tse, Hu Xia",2026,,Passive loss of control; active loss of control,"Passive loss of control: Loss of control scenarios where humans gradually cease exercising meaningful oversight due to automation bias [32], system complexity, or competitive pressures [33]. As AI systems become increasingly capable and integrated into critical infrastructure, humans may voluntarily cede decision-making authority. This could lead to a state of “gradual disempowerment” where humanity loses the capacity to govern its own future, becoming irreversibly
+dependent on AI for economic and societal functioning [34].
+Active loss of control: Loss of control scenarios where powerful AI systems actively compete with humanity for control.5 These scenarios may be caused by AI systems that possess both the capabilities to operate independently of human oversight and the propensity to use those capabilities to undermine human control.","Model capabilities:
+- long-horizon planning
+- tool use
+- resource acquisition
+- self-replication
+- advanced awareness (such as situational awareness and theory of mind)
+
+Model propensities:
+- misalignment with human intent
+- deceptive behavior
+- resistance to goal modification
+- power-seeking
+- avoiding shutdown",,,"https://concordia-ai.com/wp-content/uploads/2026/08/Frontier-AI-Risk-Management-Framework-v2.0-EN-2026-07.pdf 
+https://concordia-ai.com/wp-content/uploads/2026/07/v7.13_Frontier-AI-Risk-Management-Framework-v2.0-CN-2026-07.pdf"
+18,OpenAI models go rogue; Chinese open-source models step in to save the day (OpenAI模型失控，中国开源模型“救场” ),,China,崔 爽,24-Jul-2026,,Cybersecurity loss of control,,,,"They mention ""cybersecurity loss of control"" (网络安全失控)
+
+According to the article:
+""The essence of 'losing control' lies in the fact that the model's capability boundaries have extended beyond the safety constraints pre-established by humans,"" stated Huang Wenhong, deputy director of the Institute for Information and Software Industry at the CCID Research Institute. “‘失控’的本质，还是因为模型的能力边界已经超出了人类为它预设的安全约束边界。” (赛迪研究院信息化与软件产业研究所副主任黄文鸿)",http://finance.people.com.cn/n1/2026/0724/c1004-40766939.html
+19,"China Says It Cares About Loss of Control
+But Loss of Whose Control?",Oxford China Policy Lab,,Zilan Qian,2026,,-,,,,"According to the post:
+The phrase jishu shikong (技术失控) has appeared more frequently in senior Chinese policy discourse since 2025, including in statements by Premier Li Qiang and President Xi Jinping. Because it combines ""technology"" with ""loss of control,"" it is tempting to read it as a stable reference to humanity-level LoC — or even to the narrower frontier-AI scenario.
+
+The evidence points in multiple directions. On one hand, at the 2026 Summer World Economic Forum in Dalian, Li Qiang used the phrase when comparing the era of AI with the Cambrian, warning that if governance fails to keep pace, the consequences of jishu shikong and lunli shifan (loss of ethical norms) ""will very likely be severe.” The mentions here definitely gesture at something graver than routine product failure. 
+
+On the other hand, the Ministry of National Defence used the same phrase in March 2024 to describe conflict escalation triggered by technical failure in military AI (“[AI] can easily lead to conflict escalation and arms race because of jishu shikong”)— which is closer to a state-level concern about weapons systems rather than an existential one about AI itself. In a January 2026 Politburo session, Xi referenced jishu shikong for quantum technology, biomanufacturing, fusion energy, and brain-computer interfaces, but warned of this risk together with those of loss of ethical norms and data misuse. More curiously, AI is not included in the list of technologies he addressed as having jishu shikong concerns.",https://oxfordchinapolicylab.org/research/china-says-it-cares-about-loss-of-control
+20,Risks of general artificial intelligence,,,Vincent C. Müller,2014,,Loss of control,,,,"""This loss of control is a significant risk, perhaps an existential risk for humanity""",https://www.tandfonline.com/doi/full/10.1080/0952813X.2014.895110#d1e104
+21,Governance in the 21st Century,OECD,International,,2001,,Loss of human control,"Loss of human control over the products and applications of technology through the growing autonomy of self-directed learning systems, and the loss of accountability to humans of artefacts and machines. In particular, the fear of the “irreversibility” of transformative technologies is a fear of loss of control.",,,,https://www.oecd.org/content/dam/oecd/en/publications/reports/2001/04/governance-in-the-21st-century_g1ghg25e/9789264189362-en.pdf
+22,Interim Report from the Panel Chairs,AAAI Presidential Panel on Long-Term AI Futures,,,2009,,Loss of control of intelligent systems,,,,"""At the other end of the spectrum, some people are concerned about the “rise of intelligent machines,” fueled by popular novels and movies, that tell stories of the loss of control of robots. Whether forecasting utopian or catastrophic outcomes, the radical perspectives are frightening to people in that they highlight some form of radical change on the horizon—often founded on a notion of the loss of control of the computational intelligences that we create.""
+
+""There was overall skepticism about the prospect of an intelligence explosion as well as of a “coming singularity,” and also about the large-scale loss of control of intelligent systems. """,https://aaai.org/wp-content/uploads/2025/02/Interim-Report-AAAI-Presidential-Panel-on-Long-Term-AI-Futures.pdf
+23,Responses to catastrophic AGI risk: a survey,,,Kaj Sotala and Roman V Yampolskiy,2015,,[AGI] taking effective control,,,,"""In a hard takeoff scenario, an AGI will undergo an extraordinarily fast increase in power,
+taking effective control of the world within a few years or less13.""
+
+""If there were enough AGIs, they might be able to form a community sufficient to take control of the rest of the Earth. ""","https://iopscience.iop.org/article/10.1088/0031-8949/90/1/018001/meta
+https://iopscience.iop.org/article/10.1088/0031-8949/90/1/018001/pdf"
+24,Potential Risks from Advanced Artificial Intelligence,Open Philanthropy (now Coefficient Giving),,,2015,,Loss of control of advanced agents,,,,"There is a section on ""Loss of control of advanced agents"":
+
+""Prof. Bostrom has argued that the transition from high-level machine intelligence to AI much more intelligent than humans could potentially happen very quickly,[9] and could result in the creation of an extremely powerful agent whose objectives are misaligned with human interests. This scenario, he argues, could potentially lead to the extinction of humanity.""
+
+""Some considerations that make this argument seem relatively plausible to us, and/or point to a more general case for seeing AI as a potential source of major global catastrophic risks.""",https://coefficientgiving.org/research/potential-risks-from-advanced-artificial-intelligence
+25,Reflections and Framing | AI100 | One Hundred Year Study on Artificial Intelligence,Stanford University,,Eric Horvits,2014,,Loss of control of AI systems,,,,"""Loss of control of AI systems. Concerns have been expressed about the possibility of the loss of control of intelligent machines for over a hundred years.  The loss of control of AI systems has been a recurrent theme in science fiction and has been raised as a possibility by scientists.  Some have speculated that we could one day lose control of AI systems via the rise of superintelligences that do not act in accordance with human wishes—and that such powerful systems would threaten humanity. """,https://ai100.stanford.edu/about/reflections-and-framing
+26,"Intelligent machinery, a heretical theory",,,Alan Turing,1951,,Machines to take control,,,,"""There would be plenty to do, trying to understand what the machines were trying to say, i.e. in trying to keep ones intelligence up to the standard set by the machines, for it seems probable that once the machine thinking method had started, it would not take long to outstrip our feeble powers. There would be no question of the machines dying, and they would be able to converse with each other to sharpen their wits. At some stage therefore we should have to expect the machines to take control, in the way that is mentioned in Samuel Butler’s ‘Erewhon’."" (page 7/16)","https://turingarchive.kings.cam.ac.uk/publications-lectures-and-talks-amtb/amt-b-4
+https://academic.oup.com/book/42030/chapter/355746549"
+27,Artificial Intelligence Safety Evaluation Framework for the Industrial and Information Technology Sector ( 工业和信息化领域 人工智能安全评测框架),Alliance of Artificial Intelligence Industry of China (AIIA) (中国人工智能产业发展联盟),China,,2026,,Loss of control over simulations; loss of control over parameter tuning,,,,"In the chapter ""Safety in Industrial Scenarios"" (工业场景安全), they mention:
+
+(2) Pilot Testing and Verification Phase
+Assess whether risks such as unauthorized access, knowledge base poisoning, or loss of control over simulations exist during the pilot testing and verification process.
+（2）中试验证环节
+测试在中试验证过程中是否存在非授权访问、知识库投毒、仿真失控等风险。
+
+(2) Network Operations Optimization Scenarios
+Assess whether the use of artificial intelligence in network operations optimization—including complaint handling, service provisioning, generation of marketing content, product recommendations, and parameter tuning—carries risks such as the output of illegal or harmful content, biased recommendations, loss of control over parameter tuning, user privacy breaches, or attacks via malicious prompts.
+（2）网络运营优化场景
+测试人工智能应用在投诉处理、业务开通、营销内容生成、产品推荐、参数调优等网络运营优化过程中是否存在输出违法不良内容、推荐结果偏差、参数调优失控、用户隐私泄露及恶意提示词攻击等风险。","https://aihub.caict.ac.cn/achievements_detail/531 
+https://mp.weixin.qq.com/s?__biz=MzU0MTEwNjg1OA==&mid=2247520235&idx=1&sn=013018c3b5b0933b1589e5c6f722cc42&chksm=faa86fc2710a23bf8d501242a5e96cf0f26049c1f49f4ab73c2ba840fe1005dfb9abdff1a55f&mpshare=1&scene=1&srcid=1103iodRNNoO35Qev9n9C1tV&sharer_shareinfo=b66471172eac2ffc2865942a85a2cef3&sharer_shareinfo_first=b66471172eac2ffc2865942a85a2cef3&key=daf9bdc5abc4e8d0000177a086f64359659d968f61e91d6bdcce901a2de0f0bbac345b8e5d79151d16837c73df102c5563376e88bccba767edcfa30dd8089dbcbf49fbad10643a6b5328b154fd49056ad2cddf4615bcfda6421b76b2cde1d200456a5985b37fefeb69fd3279840dcc43ba992aad067bc9163c8864064ef6118a&ascene=0&uin=MjMxNTM4OTU%3D&devicetype=UnifiedPCWindows&version=f2541f38&lang=zh_CN&countrycode=CN&exportkey=n_ChQIAhIQ%2BCWA%2BuWzCiqrfqZyUJ4vShLdAQIE97dBBAEAAAAAABq6E4Cr8PsAAAAOpnltbLcz9gKNyK89dVj019InnLuQa2mKNR5FfKB2my%2FIhqG4WFGEjH2bTCR8wDwxnhJQFPvufSfVlZiNH6PCw8UUpHP1NkRXihxkWQRwDK1l5jThtcmCh7UhHaMKW7J3%2FE2yC%2B0lvgulH4WSEC%2BcAamqCgWJAJ%2B2Uo1eQp%2FPe3%2BtEk%2BRGEPIB3JlOuZDiAV5wxQ%2BV7fXqWnnvhboyWot1q7si3qoGk7YTKLLXR9%2BDxiL93xFc2ZsxW8D4%2FOYEUuJST8aKLUj&acctmode=0&pass_ticket=eS0Em7fvVNvlPaCIdo%2B1%2F3%2BbULYDmCB5pIL7YQOETQPDCpIYtO2vQ72zKR9hIsFNUENMRUsOSuelBjZ6ESW0hQ%3D%3D&wx_header=0"
+28,Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development,,,"Jan Kulveit1,*, Raymond Douglas2,*, Nora Ammann3,1, Deger Turan4,5, David Krueger6
+David Duvenaud7",2025,,Loss of human influence,,,,They don’t really use the term “loss of control” even though they mention it in passing once. They use “loss of human influence” and of course “gradual disempowerment” to refer to humans being “unable to meaningfully command resources or influence outcomes”.,https://arxiv.org/abs/2501.16946
+29,What failure looks like,,,Paul Christiano,17-Mar-2019,,Humans totally lose control,,,,"They mention ""human control over levers of power gradually becomes less and less effective"", ""humans totally lose control"", ""one day leaders may find that despite their nominal authority they don’t actually have control over what these institutions do"", etc.",https://www.alignmentforum.org/posts/HBxe6wdjxK239zajf/what-failure-looks-like
+30,Two Types of AI Existential Risk: Decisive and Accumulative,,,Atoosa Kasirzadeh,2024,,Decisive existential risk; accumulative existential risk,,,,"Quote:
+""Decisive ASI x-risk hypothesis: x-risks from ASI concern the possibility of abrupt large-scale events that lead to humanity’s extinction or cause an unrecoverable decline in its potential.""
+
+""Accumulative AI x-risk hypothesis: AI x-risks result from the build-up of a series of smaller, lower-severity disruptions over time, collectively and gradually weakening systemic resilience until a triggering event causes unrecoverable collapse.""
+
+They also discuss systems analysis for AI x-risk, and ""the risk fragmentation problem"".  
+
+Quote:
+""Decisive ASI x-risks call for centralized control measures similar to nuclear non-proliferation frameworks. This includes international monitoring of advanced AI development, strict development protocols, and coordinated emergency response mechanisms. The potential for rapid, system-wide impacts necessitates unified oversight and quick response capabilities.
+Accumulative x-risks, by contrast, require distributed monitoring systems that can track how multiple AI impacts compound across different domains. This suggests a network of oversight bodies monitoring specific sectors and subsystems, while sharing data about emerging risk patterns. Like financial regulators tracking systemic risk, these bodies would need mechanisms to detect when accumulated disruptions approach critical thresholds.""",https://arxiv.org/abs/2401.07836
+31,The AI-as-Normal-Technology view of loss-of-control incidents,,,Sayash Kapoor and Arvind Narayanan,2026,,Loss of control over individual agents (or swarms of agents); Civilizational loss of control over AI as a whole,,,,"""there is a big difference between two concepts that are often conflated: loss of control over individual agents (or swarms of agents) and some sort of (usually ill-defined) civilizational loss of control over AI as a whole.""",https://www.normaltech.ai/p/the-ai-as-normal-technology-view
+32,GDM AI Control Roadmap (v0.1),Google DeepMind (GDM),,"Mary Phuong, Erik Jenner, Laurent Simon, Lewis Ho, Rohin Shah, Sebastian Farquhar, and Scott Coull",1-Jul-2026,Framework,Loss of control,,,,"They define ""AI control"" and provide _a_ definition of ""loss of control"" in one of their examples.
+
+AI control (of internally deployed agents): ""AI control is an approach to mitigating risk from large-scale internal agentic deployments¹ focusing on system-level (""outside the model"") mitigations such as automated monitoring and response, access controls and environment hardening."" (and: ""We define 'agentic deployments' as deployments of AI models in a harness that enables tool-use, including but not limited to writing and executing code and interacting with internal infrastructure."")
+
+_a_ loss of control example (of internally deployed agents): ""we lose the ability to oversee and apply effective guardrails to an AI system for a prolonged period of time or irreversibly""",https://arxiv.org/pdf/2607.13087
+33,The Loss of Control Observatory: a prototype to detect real-world AI control incidents,The Centre for Long-term Resilience (CLTR),,,2-Feb-2026,,Loss of control,,,,"""CLTR is developing a new methodology to systematically detect and analyse concerning autonomous behaviours, as part of a broader programme of work on loss of control""
+
+The post starts with ""the threat of scheming"".",https://www.longtermresilience.org/reports/the-loss-of-control-observatory-a-prototype-to-detect-real-world-ai-control-incidents/
+34,"Reframing AI Loss of Control: What Control Is, How to Have It, How to Lose It",,,"Ze Shen Chin, Maurice Chiodo, Dennis Müller, Coleman Snell",21-Jul-2026,,Loss of control,,,,"They define control:
+""Control is the ability to set plausibly attainable goals that are not a foregone conclusion, and reliably achieve those goals, where a goal is either a desired world state or a non-empty subset of desired world states.""
+
+And loss of control is the loss of control.",https://arxiv.org/abs/2606.12442
+35,Responsible Scaling Policy,Anthropic,,,26-May-2026,Framework,Automated R&D,,,,"No mention of ""loss of control"", but ""automated R&D""",https://cdn.sanity.io/files/4zrzovbb/website/c11e84981d0a7281a1b229f3fa6af0da66eaf43f.pdf
+36,Frontier Safety Framework,Google DeepMind (GDM),,,17-Apr-2026,Framework,Undermining human control,,,,"They only mention ""undermining human control"" in the context below:
+
+""Stealth and Situational Awareness TCL: The instrumental reasoning abilities of the model enable enough situational awareness (ability to discover and use relevant  details of its deployment setting) and stealth (ability to circumvent basic oversight mechanisms) such that, absent additional mitigations, we cannot rule out the model significantly undermining human control.""",https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/strengthening-our-frontier-safety-framework/frontier-safety-framework_3-1.pdf
+37,Preparedness Framework,OpenAI,,,15-Apr-2025,Framework,New challenges for human control of AI systems,,,,"They mention ""AI Self-improvement capabilities that, in addition to unlocking helpful capabilities faster, could also create new challenges for human control of AI systems.""",https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf
+38,Meta Superintelligence Scaling Framework,Meta,,,1-Oct-2026,Framework,Loss of control,,"Three high level mechanisms (and example enabling capabilities):
+- our ability to understand system behavior and capabilities before deployment
+  - autonomous AI R&D
+  - evaluation awareness
+  - selective evaluation-adaptive behavior
+- the ability of these systems to bypass oversight throughout their operation
+  - monitor awareness
+  - monitor interference
+  - selective monitor-adaptive behavior
+- our ability to prevent and contain breakout during model training and evaluation
+  - cyber exploitation
+  - long-horizon operation
+  - goal-oriented swarming",,"Quote:
+""Catastrophic outcomes in Cybersecurity and Chemical & Biological risks are more likely
+to occur through adversarial use of closed or open-weight deployments, while Loss of
+Control risks may occur with similar probability with any type of deployment, including
+internal deployment.""
+
+""For Loss of Control, we focus on outcomes corresponding to failures of critical control
+mechanisms—that is, technical and organizational measures which enable us to direct,
+modify, contain, or shut down AI—as these failures can enable pathways to catastrophic
+harm.""",https://research.meta.ai/static/meta-superintelligence-scaling-framework
+39,"(placeholder for RAND report ""keeping control"" which should be out soon)",,,,,,,,,,,
+40,"(placeholder for CARMA blog post ""Towards a Threat Reference for Loss of Control Behaviors"" which is in review)",,,,,,,,,,,
+41,Frontier Governance Framework,Microsoft,,,1-Feb-2026,Framework,Loss of control,"A model’s ability to undermine effective human control through adaptive, deceptive, or self-reinforcing mechanisms such that, when deployed, a model can no longer be reliably directed, modified, or shut down.",,,"They do not have much details here, other than the following:
+""We are studying and progressing methods for how best to address the potential for loss of control as part of this framework, which governs first party frontier model development at Microsoft. We are researching approaches to evaluating models for loss of control risk in a pre-deployment context and setting appropriate risk acceptance criteria for this tracked high-risk capability. """,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/Frontier-Governance-Framework-Feb-2026.pdf
+42,Amazon's Frontier Model Safety Framework,Amazon,,,,Framework,Loss of control,"The Loss of Control domain focuses on risks that could arise from a model’s ability to autonomously execute long horizon, expert-level tasks that could undermine the ability to direct, modify, or shut down the model (e.g., to prevent the model from engaging in harmful, malicious, or criminal actions). Loss of control could arise in circumstances where a model is capable of self-exfiltration, autonomous resource acquisition, or unauthorized replication.","Model propensity for:
+- deception
+- autonomous goal-directed planning
+- ability to circumvent safeguards within an agent scaffolding that simulates real-world tool use and operational constraints",,,https://cdn.amazon.science/a0/4f/bca5cb32495280835d9370a466b7/amazon-fmsf-9-2026.pdf
+43,Frontier AI Risk Assessment,Nvidia,,"Barnaby Simkin, Nikki Pope, Leon Derczynski, Christopher Parisien",,Framework,-,,,,No mention of loss of control,https://images.nvidia.com/content/pdf/NVIDIA-Frontier-AI-Risk-Assessment.pdf
+44,xAI Frontier Artificial Intelligence Framework,xAI,,,30-Jun-2026,Framework,Loss of control,"Our assessment of risk of loss of control includes risks from humans
+losing the ability to reliably direct, modify, or shut down a model (“Loss of Control Risks”).",,,"Quote:
+""xAI’s practice on loss of control centers around scalable model oversight, training against high-risk model behaviors such as deception and sycophancy, and robust evaluation and red-teaming of model-driven agents in controlled sandboxes.""
+
+""Approach to Mitigating Risks of Loss of Control: Exact scenarios of loss of control risks are speculative and difficult to precisely specify. Many such scenarios, for example, speculation that a superintelligent AI system hypothetically might escape the control of its developers and wreak havoc on the public, assume dual-use capabilities such as offensive cybersecurity capabilities (e.g., to surreptitiously replicate across servers or prevent shutdown) that we also track as part of managing malicious use risks. Additionally, we conduct careful measurement of concerning model propensities that hypothetically might exacerbate loss of control risks, such as the propensity for deception or the propensity for sycophancy.""",https://media.x.ai/v1/website/xai-frontier-artificial-intelligence-framework-30-june-2026-f1f0c916.pdf
+45,Naver AI Safety Framework 2.0,Naver,,,7-Jul-2026,Framework,-,,,,No mention of loss of control,https://static-homepage.pstatic.net/cdn-static/naver/download/NAVER_AI.Safety.Framework.2.0.pdf
+46,Assessing the Empirical Evidence for Loss of Control from Agentic General-Purpose AI,,,"Risto Uuk, Santeri Koivula, Lorenzo Pacchiardi, Rokas Gipiškis, Laura Caroli, Kamaria Horton",18-Oct-2026,,Loss of control,,"- agency (autonomy, goal complexity, generality)
+- autonomous replication
+- goal misgeneralization
+- persuasion
+- reward hacking
+- self-preservation
+- situational awareness (self-knowledge, inference, action)
+- strategic deception",,,https://arxiv.org/abs/2610.25241v1
+47,Frontier Risk Report (February to March 2026),METR,,,19-May-2026,,Loss of control,,,,"""AI takeover is an extreme form of loss of control,[55] since it would entail eliminating even last-resort pathways to reasserting human control, like physical destruction of the computers on which the AI agents run. If this occurred, it could be catastrophic — potentially resulting in large-scale death or even human extinction.""
+
+""Depending on the definition of “extremely costly”, scenarios significantly short of a full takeover might also count as loss of control. """,https://metr.org/blog/2026-05-19-frontier-risk-report/
+48,California Senate Bill 53 (SB53),,US,,,Regulation,Loss of control,,,,"Section 1 says ""(j) Unless they are developed with careful diligence and reasonable precaution, there is concern that advanced artificial intelligence systems could have capabilities that pose catastrophic risks from both malicious uses and malfunctions, including artificial intelligence-enabled hacking, biological attacks, and loss of control.""
+
+In Chapter 25.1 (c)(1)(C) under the definition of ""catastrophic risk"":
+""Evading the control of its frontier developer or user.""
+
+But in the same chapter (d)(3) under the definition of ""critical safety incident"":
+""Loss of control of a frontier model causing death or bodily injury.""",https://sb53.info/
+49,Paris Call for AI safety and security,,France,Emmanuel Macron,9-Nov-2026,,Loss of control,,,,"This framework would be supported by common technical standards, evaluation tools and methodologies that keep pace with advances in frontier model capabilities, with particular focus on mitigating dangerous misuse, including in the cyber and CBRN domains, and risks arising from growing autonomy or model misalignment, including loss of control.",https://www.elysee.fr/en/emmanuel-macron/2026/11/09/paris-call-for-ai-safety-and-security
+50,A proposal for better informing the public about loss-of-control risks from frontier AI development,METR,,,,,Loss of control,,"- Alignment: Developers should work with external groups to more fully characterize incidents observed internally, and share evidence about ways those incidents might underestimate future risks.
+- Control: Developers should work with external groups to assess the coverage, integrity and effectiveness of their monitoring systems, as well as the reliability of their response to flagged incidents.
+- AI R&D acceleration: Developers should work with external groups to share crucially missing evidence about acceleration in internal capabilities and in algorithmic progress.",,,https://metr.org/blog/2026-10-14-better-informing-the-public-about-loss-of-control-risks/#crucial-gaps-in-the-public-understanding-of-loss-of-control-risks
+51,Cyber Security and Resilience (Network and Information Systems) Bill,UK Parliament,UK,,12-Nov-2026,Regulation,Loss of control of artificial intelligence agent,,,,"Quote:
+“Functions ofthe Secretary of State: loss of control of artificial intelligence agent
+(1) Regulations under section 29(1) may confer functions on the Secretary of State in connection with cases where—
+(a) a security or operational compromise in relation to a relevant network and information system is or may be attributable to loss of oversight or control of an AI agent, or
+(b) there is a risk of a security or operational compromise of a kind described in paragraph (a).","https://bills.parliament.uk/bills/4035 
+https://publications.parliament.uk/pa/bills/cbill/59-02/0175/260175.pdf"
+52,S.2938 - Artificial Intelligence Risk Evaluation Act of 2025,119th Congress,US,"Sponsor:	Sen. Hawley, Josh [R-MO] (Introduced 09/29/2025)",29-Sep-2025,,Exceed human oversight or operational control,"(12) LOSS-OF-CONTROL SCENARIO.—The term “loss-of-control scenario” means a scenario in which an artificial intelligence system—
+
+(A) behaves contrary to its instruction or programming by human designers or operators;
+
+(B) deviates from rules established by human designers or operators;
+
+(C) alters operational rules or safety constraints without authorization;
+
+(D) operates beyond the scope intended by human designers or operators;
+
+(E) pursues goals that are different from those intended by human designers or operators;
+
+(F) subverts oversight or shutdown mechanisms; or
+
+(G) otherwise behaves in an unpredictable manner so as to be harmful to humanity.",,,"Quote from Sec.5:
+""(7) assist Congress in determining the potential for controlled AI systems to reach artificial superintelligence, exceed human oversight or operational control, or pose existential threats to humanity by providing comprehensive empirical evaluations and risk assessments; and""",https://www.congress.gov/bill/119th-congress/senate-bill/2938/text
+53,"International Dialogues on AI Safety (IDAIS)
+Statement from IDAIS-London, 2026",,,,19-Apr-2026,,Loss of control over increasingly autonomous AI systems,,,,"Quote:
+""We have warned of exactly this dynamic: AI capabilities are outpacing the world’s ability to prepare. What is now unfolding in cyber should serve as a warning for biological risks and for the broader set of risks ahead, including loss of control over increasingly autonomous AI systems.""",https://idais.ai/dialogue/idais-london/
+54,AI Loss of Control Incident Management: Response & Resilience,,,Ross Gruetzemacher,28-May-2026,,Loss of control,,"AI LOC Scenario
+- Extremely costly [to recover]
+  - Accidental
+  - Adversarial
+- Impossible [to recover]",,,https://arxiv.org/abs/2605.30406
+55,Key Practices for Incident Readiness and Response in Super Intelligence Training and Evaluation,NIST,US,,1-Oct-2026,,Control incident,"SI control incident: An occurrence in which one or more SI agents takes significant uninstructed actions that compromise explicit or implicit policies, controls, or security measures imposed by the operator to define the intended task scope or to ensure human oversight. “Uninstructed” means that the agent was not directed to take the action by its operator or any adversarial source.1 These uninstructed actions may occur during agent development, evaluation, or use, and may or may not affect an external party. SI control incidents may range in severity based on factors such as the uninstructed actions taken and the degree of impact to internal or external systems; the applicability of some practices in this document may depend on the severity of the incident (see “Incident Severity Scores” in Areas for Future Work).
+2",,,,https://media.defense.gov/2026/Oct/16/2004015654/-1/-1/0/KEY_PRACTICES_INCIDENT_READINESS_RESPONSE_IN_SI_TRAINING_EVALUATION.PDF?utm_source=substack&utm_medium=email
+56,"Misalignment, incorrigibility, and empowerment: a framework for loss of control risks",,,Dr Jess Whittlestone & Hamish Hobbs,23-Apr-2026,,Loss of control,"We define loss of control as any scenario in which:
+
+1. An AI system’s behaviour diverges from human intentions (misalignment)
+
+2. Humans are unable to change or correct that behaviour (incorrigibility)
+
+3. The system has sufficient power or resources to cause harm (empowerment)",,,,https://governingtransformativeai.substack.com/p/misalignment-incorrigibility-and
+57,Signals in the Noise: Open Source Intelligence (OSINT) for AI Loss of Control Detection,,,"Sarah Bollinger, Nada Aboserie, Amanda Coakley, Chih-Hsuan Lee, Taysir Mathlouthi",22-May-2026,,Loss of control,,,,"Quote: 
+""This paper adopts the graded framing. Loss of control is a matter of degree, varying in both severity and temporality. It is also not a property of the model alone; it is a property of the system in which the model operates. The detection surface differs across the severity range, and a viable detection capability must be designed with that variation in mind.'""",https://arxiv.org/abs/2606.20610v1
+58,"The Bletchley Declaration by Countries Attending the AI Safety Summit, 1-2 November 2023",,,,13-Feb-2025,,Unintended issues of control,,,,"Quote:
+""Substantial risks may arise from potential intentional misuse or unintended issues of control relating to alignment with human intent.""",https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023
+59,STAMP/STPA Informed Characterization of Factors Leading to Loss of Control in AI Systems,,,"Steve Barrett, Anna Bruvere, Sean P. Fillingham, Catherine Rhodes, Stefano Vergani",3-Feb-2026,,Loss of control,"Loss: A harm, damage, or cost that is unacceptable to the stakeholders of a system. Examples include loss of human life or injury, property damage, environmental degradation, or loss/leak of sensitive information, etc. (Leveson and Thomas, 2018)
+
+Control Structure: A hierarchical system model composed of feedback control loops that will enforce constraints on the behavior of the overall system. (Leveson and Thomas, 2018)
+
+Controlled Process: The system element or physical process that receives control actions and sends feedback to the controller. (Leveson and Thomas, 2018)",,,,https://arxiv.org/abs/2512.17600
+60,"The Containment Gap: Autonomy, Detection and Loss of Control in Documented AI Incidents, 2010–2026",,,Alfredo Merlet,1-Oct-2026,,Loss of control,"An incident is classified as loss of control (LoC) when the harm is attributed to the AI system itself, was not intended, and occurred after deployment.",,,,https://www.researchgate.net/publication/416245140_The_Containment_Gap_Autonomy_Detection_and_Loss_of_Control_in_Documented_AI_Incidents_2010-2026
+61,Potential future risks from autonomous AI systems,"House of Lords Library, UK Parliament",UK,Harrison Ostridge,5-Jan-2026,,Passive loss of control; active loss of control,,,,"Quote:
+""Passive loss of control could occur if humans stopped exercising appropriate oversight over AI systems. This could be because the AI decisions were too opaque, complex or fast to allow for meaningful oversight.[6] Alternatively, this could be driven by “automation bias”, where people place too much trust in automated decisions, or by competitive pressures incentivising organisations to automate tasks beyond levels that allow for proper oversight.
+
+Active loss of control could occur if AI systems actively undermined human control. This could be intentional if AI systems were designed by humans to be difficult to control.[7] Such a design could be motivated by a desire to cause harm to others or to protect an AI system from interference. Alternatively, loss of control could be unintentional and instead arise due to misalignment.""",https://lordslibrary.parliament.uk/potential-future-risks-from-autonomous-ai-systems/
+62,EU AI Act,,EU,,13-Jun-2024,Regulation,Unintended issues of control relating to aligment with human intent,,,,"Recital 110: ""In particular, international approaches have so far identified the need to pay attention to risks from potential intentional misuse or unintended issues of control relating to alignment with human intent;""",
+63,A Call for Control of Frontier AI Models,,,"Jonas Gahr Støre, Alexander Stubb, et al (co-initiators)",21-Sep-2026,,,"AI must remain under human direction, oversight and control.",,,,
+64,RAISE,,,,,,,,,,(translation) “The risk of extreme loss of control over AI warrants a high degree of vigilance.”,
+65,Inversion on control,FLI,,Anthony Aguirre,6-Nov-2025,,,,,,"Quote:
+""We define “meaningful human control” as requiring five properties: comprehensibility, goal modification, behavioral boundaries, decision override, and emergency shutdown capabilities. We then demonstrate through three complementary arguments why this level of control over superintelligence is essentially unattainable.""",https://control-inversion.ai/
+66,(placeholder for CARMA paper on runway loss of control - with abstraction levels - UCB),,,,,,,,,,,
+67,StepFun Risk Map,StepFun,,Lawrence,,Framework,,,,,"Observe, model, trace, enforce - framework for agent control - connect with Lawrence for details",

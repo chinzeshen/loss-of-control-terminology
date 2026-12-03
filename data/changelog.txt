@@ -1,0 +1,49 @@
+--- 2026-12-03
+terms added: 0 []
+terms removed: 0 []
+values changed: 0 []
+--- 2026-12-03
+terms added: 0 []
+terms removed: 0 []
+values changed: 0 []
+--- 2026-12-03
+terms added: 0 []
+terms removed: 0 []
+values changed: 0 []
+--- 2026-12-03
+terms added: 0 []
+terms removed: 0 []
+values changed: 0 []
+--- 2026-12-03
+terms added: 0 []
+terms removed: 0 []
+values changed: 0 []
+--- 2026-12-03
+terms added: 0 []
+terms removed: 0 []
+values changed: 0 []
+--- 2026-12-03
+terms added: 0 []
+terms removed: 0 []
+values changed: 0 []
+--- 2026-12-03
+terms added: 0 []
+terms removed: 0 []
+values changed: 28 ['D0006:loss-of-control.date', 'D0017:cybersecurity-loss-of-control.date', 'D0028:humans-totally-lose-control.date', 'D0031:loss-of-control.date', 'D0032:loss-of-control.date', 'D0033:loss-of-control.date', 'D0034:automated-r-d.date', 'D0035:undermining-human-control.date', 'D0036:new-challenges-for-human-control-of-ai-systems.date', 'D0037:loss-of-control.date']
+new columns: ['Capabilities vs propensities', 'Concrete vs abstract', 'Done by AIs themselves vs done by humans misusing AIs', 'Fast vs slow', 'Irreversible vs reversible', 'Model-centric vs system-centric', 'One-off event vs systemic/structural impact', 'Real-world measurement vs benchmark measurements', 'Severe vs not severe', 'date_from', 'jurisdiction_from', 'type_from']
+--- 2026-12-03
+terms added: 0 []
+terms removed: 0 []
+values changed: 0 []
+--- 2026-12-03
+terms added: 0 []
+terms removed: 0 []
+values changed: 17 ['D0001:loss-of-control.type', 'D0001:loss-of-control.type_from', 'D0002:loss-of-control.date', 'D0002:loss-of-control.date_precision', 'D0002:loss-of-control.date_from', 'D0002:loss-of-control.type', 'D0002:loss-of-control.type_from', 'D0003:loss-of-control.date', 'D0003:loss-of-control.date_precision', 'D0003:loss-of-control.date_from']
+--- 2026-12-03
+terms added: 0 []
+terms removed: 0 []
+values changed: 465 ['D0001:loss-of-control.Model-centric vs system-centric', 'D0001:loss-of-control.Concrete vs abstract', 'D0001:loss-of-control.Done by AIs themselves vs done by humans misusing AIs', 'D0001:loss-of-control.Capabilities vs propensities', 'D0002:loss-of-control.Severe vs not severe', 'D0002:loss-of-control.Irreversible vs reversible', 'D0002:loss-of-control.Model-centric vs system-centric', 'D0002:loss-of-control.One-off event vs systemic/structural impact', 'D0002:loss-of-control.Concrete vs abstract', 'D0003:loss-of-control.Concrete vs abstract']
+--- 2026-12-03
+terms added: 0 []
+terms removed: 0 []
+values changed: 0 []

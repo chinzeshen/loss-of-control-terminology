@@ -1,0 +1,65 @@
+term_id,doc_id,term_order,term,term_key
+D0001:loss-of-control,D0001,1,Loss of control,loss of control
+D0002:loss-of-control,D0002,1,Loss of control,loss of control
+D0003:loss-of-control,D0003,1,Loss of control,loss of control
+D0004:loss-of-control,D0004,1,Loss of control,loss of control
+D0005:loss-of-control,D0005,1,Loss of control,loss of control
+D0006:loss-of-control,D0006,1,Loss of control,loss of control
+D0007:model-loss-of-control,D0007,1,Model loss of control,model loss of control
+D0009:loss-of-control,D0009,1,Loss of control,loss of control
+D0010:loss-of-control,D0010,1,Loss of control,loss of control
+D0011:loss-of-human-control,D0011,1,Loss of human control,loss of human control
+D0011:loss-of-control-in-operation-and-execution,D0011,2,loss of control in operation and execution,loss of control in operation and execution
+D0011:loss-of-control-over-knowledge-related-to-nuclear-biological,D0011,3,"loss of control over knowledge related to nuclear, biological, chemical, and missile weapons","loss of control over knowledge related to nuclear, biological, chemical, and missile weapons"
+D0011:loss-of-control-over-swarm-embodied-ai,D0011,4,loss of control over swarm embodied AI,loss of control over swarm embodied ai
+D0011:technological-loss-of-control,D0011,5,technological loss of control,technological loss of control
+D0012:permissions-boundary-loss-of-control,D0012,1,Permissions boundary loss of control,permissions boundary loss of control
+D0013:loss-of-operational-control,D0013,1,Loss of operational control,loss of operational control
+D0014:violent-loss-of-control,D0014,1,Violent loss of control,violent loss of control
+D0015:loss-of-control,D0015,1,Loss of control,loss of control
+D0016:passive-loss-of-control,D0016,1,Passive loss of control,passive loss of control
+D0016:active-loss-of-control,D0016,2,active loss of control,active loss of control
+D0017:cybersecurity-loss-of-control,D0017,1,Cybersecurity loss of control,cybersecurity loss of control
+D0019:loss-of-control,D0019,1,Loss of control,loss of control
+D0020:loss-of-human-control,D0020,1,Loss of human control,loss of human control
+D0021:loss-of-control-of-intelligent-systems,D0021,1,Loss of control of intelligent systems,loss of control of intelligent systems
+D0022:agi-taking-effective-control,D0022,1,[AGI] taking effective control,[agi] taking effective control
+D0023:loss-of-control-of-advanced-agents,D0023,1,Loss of control of advanced agents,loss of control of advanced agents
+D0024:loss-of-control-of-ai-systems,D0024,1,Loss of control of AI systems,loss of control of ai systems
+D0025:machines-to-take-control,D0025,1,Machines to take control,machines to take control
+D0026:loss-of-control-over-simulations,D0026,1,Loss of control over simulations,loss of control over simulations
+D0026:loss-of-control-over-parameter-tuning,D0026,2,loss of control over parameter tuning,loss of control over parameter tuning
+D0027:loss-of-human-influence,D0027,1,Loss of human influence,loss of human influence
+D0028:humans-totally-lose-control,D0028,1,Humans totally lose control,humans totally lose control
+D0029:decisive-existential-risk,D0029,1,Decisive existential risk,decisive existential risk
+D0029:accumulative-existential-risk,D0029,2,accumulative existential risk,accumulative existential risk
+D0030:loss-of-control-over-individual-agents-or-swarms-of-agents,D0030,1,Loss of control over individual agents (or swarms of agents),loss of control over individual agents (or swarms of agents)
+D0030:civilizational-loss-of-control-over-ai-as-a-whole,D0030,2,Civilizational loss of control over AI as a whole,civilizational loss of control over ai as a whole
+D0031:loss-of-control,D0031,1,Loss of control,loss of control
+D0032:loss-of-control,D0032,1,Loss of control,loss of control
+D0033:loss-of-control,D0033,1,Loss of control,loss of control
+D0034:automated-r-d,D0034,1,Automated R&D,automated r&d
+D0035:undermining-human-control,D0035,1,Undermining human control,undermining human control
+D0036:new-challenges-for-human-control-of-ai-systems,D0036,1,New challenges for human control of AI systems,new challenges for human control of ai systems
+D0037:loss-of-control,D0037,1,Loss of control,loss of control
+D0038:loss-of-control,D0038,1,Loss of control,loss of control
+D0039:loss-of-control,D0039,1,Loss of control,loss of control
+D0041:loss-of-control,D0041,1,Loss of control,loss of control
+D0043:loss-of-control,D0043,1,Loss of control,loss of control
+D0044:loss-of-control,D0044,1,Loss of control,loss of control
+D0045:loss-of-control,D0045,1,Loss of control,loss of control
+D0046:loss-of-control,D0046,1,Loss of control,loss of control
+D0047:loss-of-control,D0047,1,Loss of control,loss of control
+D0048:loss-of-control-of-artificial-intelligence-agent,D0048,1,Loss of control of artificial intelligence agent,loss of control of artificial intelligence agent
+D0049:exceed-human-oversight-or-operational-control,D0049,1,Exceed human oversight or operational control,exceed human oversight or operational control
+D0050:loss-of-control-over-increasingly-autonomous-ai-systems,D0050,1,Loss of control over increasingly autonomous AI systems,loss of control over increasingly autonomous ai systems
+D0051:loss-of-control,D0051,1,Loss of control,loss of control
+D0052:control-incident,D0052,1,Control incident,control incident
+D0053:loss-of-control,D0053,1,Loss of control,loss of control
+D0054:loss-of-control,D0054,1,Loss of control,loss of control
+D0055:unintended-issues-of-control,D0055,1,Unintended issues of control,unintended issues of control
+D0056:loss-of-control,D0056,1,Loss of control,loss of control
+D0057:loss-of-control,D0057,1,Loss of control,loss of control
+D0058:passive-loss-of-control,D0058,1,Passive loss of control,passive loss of control
+D0058:active-loss-of-control,D0058,2,active loss of control,active loss of control
+D0059:unintended-issues-of-control-relating-to-aligment-with-human,D0059,1,Unintended issues of control relating to aligment with human intent,unintended issues of control relating to aligment with human intent

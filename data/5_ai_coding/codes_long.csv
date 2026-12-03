@@ -1,0 +1,580 @@
+term_id,dimension,score,justification,quote,model,prompt_version,ai_key
+D0001:loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,9533dd5a1291edd7
+D0001:loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,8bc27825eb7473d5
+D0001:loss-of-control,Model-centric vs system-centric,5,"Defined entirely as humans losing the ability to direct, modify or shut down a model.","losing the ability to reliably direct, modify, or shut down a model",claude-code/claude-opus-5-5,code-v1,e15fa67fd3beb480
+D0001:loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,10ab62a469dc87fa
+D0001:loss-of-control,Concrete vs abstract,3,The definition lists specific mechanisms such as self-replication and deception rather than staying general.,"self-replication, self-improvement, deception",claude-code/claude-opus-5-5,code-v1,6f7af5d894146071
+D0001:loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,68d2e8632cf74896
+D0001:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,23399826748b93ee
+D0001:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,4,"All listed sources are behaviours of the AI itself (misalignment, power-seeking); misuse is not mentioned.",misalignment with human intent or values,claude-code/claude-opus-5-5,code-v1,958861bfe478bb60
+D0001:loss-of-control,Capabilities vs propensities,0,"The listed sources mix capabilities (self-replication, self-improvement) and propensities (misalignment, power-seeking, resistance to goal modification) roughly equally.","misalignment with human intent or values, self-reasoning, self-replication",claude-code/claude-opus-5-5,code-v1,c96d667c38348a96
+D0002:loss-of-control,Severe vs not severe,3,"The taxonomy spans mild deviations to maximally severe events, but the LoC categories proper (bounded and strict) are severe.",Strict LoC captures events that are maximally severe and permanent,claude-code/claude-opus-5-5,code-v1,7dc48ccd50fbe6f2
+D0002:loss-of-control,Irreversible vs reversible,0,Covers events that are possible to contain as well as permanent ones.,"difficult, but possible, to contain",claude-code/claude-opus-5-5,code-v1,71d546f0979f2b8d
+D0002:loss-of-control,Model-centric vs system-centric,1,"Framed around containing AI events with intrinsic factors, but extrinsic deployment context, affordances and permissions get equal weight.",Deployment context,claude-code/claude-opus-5-5,code-v1,90f6fd278856d353
+D0002:loss-of-control,One-off event vs systemic/structural impact,3,Each category is described as a class of events.,captures events that cause some harm,claude-code/claude-opus-5-5,code-v1,2c47ff55a1f0a6ec
+D0002:loss-of-control,Concrete vs abstract,2,"Gives defined degrees with examples of outcomes, though mechanisms are only named at a high level.",Bounded LoC captures events that can cause great damage,claude-code/claude-opus-5-5,code-v1,7259c700ca0e1fbf
+D0002:loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,185e9248f87ddd6d
+D0002:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,9b9edaab8037cc03
+D0002:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,24f72582ed5a1e72
+D0002:loss-of-control,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,0afca26041cfcd01
+D0003:loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,4044629a8524f988
+D0003:loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,c7935014026f97a4
+D0003:loss-of-control,Model-centric vs system-centric,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,cf5d11633828e79e
+D0003:loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,491a5135ba0fdd5f
+D0003:loss-of-control,Concrete vs abstract,-3,LoC is linked only to high-level questions without a definition or specific scenarios.,high-level questions about AI R&D acceleration,claude-code/claude-opus-5-5,code-v1,d9b41d57cb574a12
+D0003:loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,21b1287952c70a81
+D0003:loss-of-control,Fast vs slow,2,"LoC risk is tied to acceleration of AI R&D, implying concern with speed, though the speed of LoC itself is not discussed.",AI R&D acceleration,claude-code/claude-opus-5-5,code-v1,6555ca35f63abb86
+D0003:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,77628088d3294cf9
+D0003:loss-of-control,Capabilities vs propensities,3,"LoC risk is related to AI R&D acceleration, a capability trend; propensities are not mentioned.",AI R&D acceleration,claude-code/claude-opus-5-5,code-v1,f31dab75cca7600c
+D0004:loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,6fa0f96790942369
+D0004:loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,64fff11b46683370
+D0004:loss-of-control,Model-centric vs system-centric,4,"Components are all properties of the AI system (motives, capabilities, evasion of monitoring).",Misaligned motive,claude-code/claude-opus-5-5,code-v1,da5329290fba38ab
+D0004:loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,7d3ff3e2d9cc764e
+D0004:loss-of-control,Concrete vs abstract,4,"Lists specific, observable behaviours such as sandbagging and deception.",Sandbagging,claude-code/claude-opus-5-5,code-v1,b3c8d7203eff8646
+D0004:loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,e989119c2350814a
+D0004:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,94c4a445ef4c8ef3
+D0004:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,4,Components centre on the AI's own motives and evasion; human misuse is not mentioned.,Misaligned motive,claude-code/claude-opus-5-5,code-v1,28e1fb45fee302b9
+D0004:loss-of-control,Capabilities vs propensities,0,Combines misaligned motives (propensities) with harm-enabling capabilities in separate branches.,Harm enabling capability,claude-code/claude-opus-5-5,code-v1,70abec21f48a61a8
+D0005:loss-of-control,Severe vs not severe,2,"Framed as needing emergency preparedness and response, suggesting serious events, but severity is not specified.",Emergency Preparedness and Response,claude-code/claude-opus-5-5,code-v1,f910cf0482f660d6
+D0005:loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,1449185a068776a3
+D0005:loss-of-control,Model-centric vs system-centric,5,About human oversight failing to constrain the AI itself.,"human oversight fails to adequately constrain autonomous, general-purpose AI",claude-code/claude-opus-5-5,code-v1,8483ec656025d8fe
+D0005:loss-of-control,One-off event vs systemic/structural impact,3,Framed as situations and incidents.,Loss of Control Incidents,claude-code/claude-opus-5-5,code-v1,0edd778f97658b65
+D0005:loss-of-control,Concrete vs abstract,1,"A short definition, made somewhat concrete by the incident framing.",Situations in which human oversight fails,claude-code/claude-opus-5-5,code-v1,fc746b6b503873ae
+D0005:loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,a27352353158efed
+D0005:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,49f5efcbb415606e
+D0005:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,3,"Emphasises autonomous AI escaping constraint, while the failure is located in human oversight.","autonomous, general-purpose AI",claude-code/claude-opus-5-5,code-v1,99ebcce2d73f830d
+D0005:loss-of-control,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,86c55e4bb32f03f4
+D0006:loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,6f6f86905046cb9a
+D0006:loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,49c35c214413e58b
+D0006:loss-of-control,Model-centric vs system-centric,4,Components are all behaviours of the AI model.,Self-preserving behavoir,claude-code/claude-opus-5-5,code-v1,85207fa239bb55bb
+D0006:loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,788e23d54d70a42f
+D0006:loss-of-control,Concrete vs abstract,4,A list of specific behaviours that can be looked for as indications.,Unauthorized resource acquisition,claude-code/claude-opus-5-5,code-v1,87d92d2ccaf273d6
+D0006:loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,69ae87891d4f30e1
+D0006:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,1197ab32f97aaf64
+D0006:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,5,"Every component is something the AI does itself (scheming, deception, self-preservation).",Scheming,claude-code/claude-opus-5-5,code-v1,beda532926398bea
+D0006:loss-of-control,Capabilities vs propensities,-4,"Components are mostly dispositions (scheming, deception, self-preservation, goal misgeneralization) rather than capabilities.",Goal misgeneralization,claude-code/claude-opus-5-5,code-v1,47f78f9e72977bac
+D0007:model-loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,cf35d70ed52529ee
+D0007:model-loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,a4ae405da72f206e
+D0007:model-loss-of-control,Model-centric vs system-centric,4,The term itself refers to loss of control of the model.,Model loss of control,claude-code/claude-opus-5-5,code-v1,49685a07a6903e6a
+D0007:model-loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,031ef719046eeb11
+D0007:model-loss-of-control,Concrete vs abstract,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,d93ac6d35d1964b8
+D0007:model-loss-of-control,Real-world measurement vs benchmark measurements,-4,The term appears as a category in a safety benchmark.,AI Safety Benchmark 2.0,claude-code/claude-opus-5-5,code-v1,d26b1ee8816e1ec7
+D0007:model-loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,d7033519b0721d72
+D0007:model-loss-of-control,Done by AIs themselves vs done by humans misusing AIs,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,6691846bd98b576f
+D0007:model-loss-of-control,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,ce46b7fc3c6d6bc2
+D0009:loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,353d494c2e02c463
+D0009:loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,835a94727fb29c39
+D0009:loss-of-control,Model-centric vs system-centric,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,d7b528abf6afb178
+D0009:loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,37bab96c1b850822
+D0009:loss-of-control,Concrete vs abstract,-4,"Mentioned only as something to forestall through governance measures, with no specifics.",constantly refine measures to forestall loss of control,claude-code/claude-opus-5-5,code-v1,e6412148dde586f0
+D0009:loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,52899a422ecdd83d
+D0009:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,3f8fc63d371bc972
+D0009:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,d2ec9395cd302a30
+D0009:loss-of-control,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,427684152b04f672
+D0010:loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,c59cda2f857d3f09
+D0010:loss-of-control,Irreversible vs reversible,4,Defined as having no clear path to regaining control.,no clear path to regaining control,claude-code/claude-opus-5-5,code-v1,81fe8121e693041a
+D0010:loss-of-control,Model-centric vs system-centric,2,"Centred on AI systems operating outside control, with deployment-environment factors (criticality, access, permissions) also included.",Deployment environment,claude-code/claude-opus-5-5,code-v1,dbc6abcd2d8fe994
+D0010:loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,5868b9b6fe714717
+D0010:loss-of-control,Concrete vs abstract,3,Lists specific capabilities and environment factors.,Autonomous replication and adaptation,claude-code/claude-opus-5-5,code-v1,11128d0c67f1b2da
+D0010:loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,f7ffceeef23e6f21
+D0010:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,0e321cdbd3b92adc
+D0010:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,4,AI systems operate outside anyone's control; misuse is not mentioned.,AI systems operate outside of anyone’s control,claude-code/claude-opus-5-5,code-v1,ab5ee1ffbb8ec1ca
+D0010:loss-of-control,Capabilities vs propensities,4,The components are framed as capabilities.,Proposed capability,claude-code/claude-opus-5-5,code-v1,c490a2e8dfcb5dc8
+D0011:loss-of-human-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,3a531f814090091b
+D0011:loss-of-human-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,19e0d198261ea795
+D0011:loss-of-human-control,Model-centric vs system-centric,3,Refers to technical systems and models spiraling out of control.,technical systems spiraling out of control,claude-code/claude-opus-5-5,code-v1,8631cc21084b505f
+D0011:loss-of-human-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,7b8dda01f81b0b95
+D0011:loss-of-human-control,Concrete vs abstract,-2,"Discussed at the level of consensus and principles, without specifics.",Foster consensus on collaboratively addressing the risks of AI spiraling out of control,claude-code/claude-opus-5-5,code-v1,7440e6027f3e769b
+D0011:loss-of-human-control,Real-world measurement vs benchmark measurements,-2,Assessment is via developers' regular testing of models rather than monitoring deployment.,Developers should conduct regular testing,claude-code/claude-opus-5-5,code-v1,673d328e2c49767f
+D0011:loss-of-human-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,2c0c01511499a1d9
+D0011:loss-of-human-control,Done by AIs themselves vs done by humans misusing AIs,0,The same section addresses both preventing misuse and models spiraling out of control.,prevent the misuse of AI systems,claude-code/claude-opus-5-5,code-v1,017225a12101c38e
+D0011:loss-of-human-control,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,ae16263a199b19f4
+D0011:loss-of-control-in-operation-and-execution,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,91bb8bcb6d22176b
+D0011:loss-of-control-in-operation-and-execution,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,78609b1edf19ac7a
+D0011:loss-of-control-in-operation-and-execution,Model-centric vs system-centric,2,"Concerns control over how AI operates and executes, i.e. over the AI system, in an operational setting.",loss of control in operation and execution,claude-code/claude-opus-5-5,code-v1,8d33c87cf880158b
+D0011:loss-of-control-in-operation-and-execution,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,ba3c67c53a5222b0
+D0011:loss-of-control-in-operation-and-execution,Concrete vs abstract,1,"Points to operation and execution, somewhat more specific than general loss of control, but undetailed.",loss of control in operation and execution,claude-code/claude-opus-5-5,code-v1,df2edf229a628dbb
+D0011:loss-of-control-in-operation-and-execution,Real-world measurement vs benchmark measurements,-2,Assessment is via developers' regular testing of models.,Developers should conduct regular testing,claude-code/claude-opus-5-5,code-v1,a7bd8f8484c9933a
+D0011:loss-of-control-in-operation-and-execution,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,69dff5d75878bd35
+D0011:loss-of-control-in-operation-and-execution,Done by AIs themselves vs done by humans misusing AIs,0,The surrounding section addresses both misuse and systems spiraling out of control.,prevent the misuse of AI systems,claude-code/claude-opus-5-5,code-v1,e8e50bc382db7937
+D0011:loss-of-control-in-operation-and-execution,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,ba1c87dfb19384f0
+D0011:loss-of-control-over-knowledge-related-to-nuclear-biological,Severe vs not severe,4,Concerns knowledge related to weapons of mass destruction.,"nuclear, biological, chemical, and missile weapons",claude-code/claude-opus-5-5,code-v1,2c60eb458dad05a9
+D0011:loss-of-control-over-knowledge-related-to-nuclear-biological,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,7ee063223f54847f
+D0011:loss-of-control-over-knowledge-related-to-nuclear-biological,Model-centric vs system-centric,-3,"The thing over which control is lost is a domain (weapons-related knowledge), not the AI itself.","loss of control over knowledge related to nuclear, biological, chemical, and missile weapons",claude-code/claude-opus-5-5,code-v1,ba04fdc928e454a9
+D0011:loss-of-control-over-knowledge-related-to-nuclear-biological,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,f128298f04019b16
+D0011:loss-of-control-over-knowledge-related-to-nuclear-biological,Concrete vs abstract,3,Names a specific domain of concern.,"nuclear, biological, chemical, and missile weapons",claude-code/claude-opus-5-5,code-v1,b10a13f397b6c6a0
+D0011:loss-of-control-over-knowledge-related-to-nuclear-biological,Real-world measurement vs benchmark measurements,-2,Assessment is via developers' regular testing of models.,Developers should conduct regular testing,claude-code/claude-opus-5-5,code-v1,ce3ff2f1a929432b
+D0011:loss-of-control-over-knowledge-related-to-nuclear-biological,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,ff433b7534cd7ff3
+D0011:loss-of-control-over-knowledge-related-to-nuclear-biological,Done by AIs themselves vs done by humans misusing AIs,-2,"Loss of control over dangerous knowledge sits next to preventing misuse of AI systems, suggesting human misuse as the main pathway.",prevent the misuse of AI systems,claude-code/claude-opus-5-5,code-v1,219f793cc6d869bd
+D0011:loss-of-control-over-knowledge-related-to-nuclear-biological,Capabilities vs propensities,2,"Concerns the knowledge AI makes available, which is closer to a capability than a propensity.","loss of control over knowledge related to nuclear, biological, chemical, and missile weapons",claude-code/claude-opus-5-5,code-v1,5a34007332c7e9ef
+D0011:loss-of-control-over-swarm-embodied-ai,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,8f0dc0e1b1f98612
+D0011:loss-of-control-over-swarm-embodied-ai,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,1888421bea041f84
+D0011:loss-of-control-over-swarm-embodied-ai,Model-centric vs system-centric,4,Concerns losing control over the AI agents themselves (swarms of embodied AI).,loss of contorl over swarm embodied AI,claude-code/claude-opus-5-5,code-v1,fc7001541b7d3980
+D0011:loss-of-control-over-swarm-embodied-ai,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,096c2ec5cd9bb19d
+D0011:loss-of-control-over-swarm-embodied-ai,Concrete vs abstract,3,Names a specific kind of system (embodied AI swarms).,swarm embodied AI,claude-code/claude-opus-5-5,code-v1,800db96f028d745f
+D0011:loss-of-control-over-swarm-embodied-ai,Real-world measurement vs benchmark measurements,-2,Assessment is via developers' regular testing of models.,Developers should conduct regular testing,claude-code/claude-opus-5-5,code-v1,a0c9d50f0f16d1b7
+D0011:loss-of-control-over-swarm-embodied-ai,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,098f025d5a7e1d04
+D0011:loss-of-control-over-swarm-embodied-ai,Done by AIs themselves vs done by humans misusing AIs,0,The surrounding section addresses both misuse and systems spiraling out of control.,prevent the misuse of AI systems,claude-code/claude-opus-5-5,code-v1,7860b0510935bd4e
+D0011:loss-of-control-over-swarm-embodied-ai,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,9c069831f916db29
+D0011:technological-loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,c2d935880f0f953f
+D0011:technological-loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,7688372a44bd5f9a
+D0011:technological-loss-of-control,Model-centric vs system-centric,3,Refers to technical systems spiraling out of control.,technical systems spiraling out of control,claude-code/claude-opus-5-5,code-v1,21c94c0721dd5847
+D0011:technological-loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,7914b522d450144c
+D0011:technological-loss-of-control,Concrete vs abstract,-2,A general label without specifics.,technological loss of control,claude-code/claude-opus-5-5,code-v1,2a158daed80f521a
+D0011:technological-loss-of-control,Real-world measurement vs benchmark measurements,-2,Assessment is via developers' regular testing of models.,Developers should conduct regular testing,claude-code/claude-opus-5-5,code-v1,82925d2e85d0bd49
+D0011:technological-loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,8031d351cbd572ae
+D0011:technological-loss-of-control,Done by AIs themselves vs done by humans misusing AIs,0,The surrounding section addresses both misuse and systems spiraling out of control.,prevent the misuse of AI systems,claude-code/claude-opus-5-5,code-v1,83920b27ccf7cf0f
+D0011:technological-loss-of-control,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,bc837aa75d27fbe1
+D0012:permissions-boundary-loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,8a8ee5c042c74e1b
+D0012:permissions-boundary-loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,4e163a0f319ca569
+D0012:permissions-boundary-loss-of-control,Model-centric vs system-centric,-2,Framed as a security-governance problem of permissions and authorization boundaries in a multi-agent system.,授权边界失控,claude-code/claude-opus-5-5,code-v1,5744cf9b2cd63e2b
+D0012:permissions-boundary-loss-of-control,One-off event vs systemic/structural impact,-1,Describes a cascading expansion that propagates through delegation chains rather than a single event.,"uncontrolled, cascading expansion of permissions",claude-code/claude-opus-5-5,code-v1,8f982a3dbceb5698
+D0012:permissions-boundary-loss-of-control,Concrete vs abstract,4,Describes a specific mechanism in a specific setting (multi-level delegation).,multi-level delegation scenarios,claude-code/claude-opus-5-5,code-v1,b453422ca3c9afbc
+D0012:permissions-boundary-loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,1a70a2db5f3be65a
+D0012:permissions-boundary-loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,87719e1f30549c9f
+D0012:permissions-boundary-loss-of-control,Done by AIs themselves vs done by humans misusing AIs,3,Downstream agents acquire capabilities beyond their authorization; no human misuse is mentioned.,downstream agents may acquire capabilities,claude-code/claude-opus-5-5,code-v1,8064841c756f115f
+D0012:permissions-boundary-loss-of-control,Capabilities vs propensities,4,Framed in terms of agents acquiring capabilities beyond their authorized scope.,acquire capabilities that exceed the scope of their original authorization,claude-code/claude-opus-5-5,code-v1,5bb473cbafe933f4
+D0013:loss-of-operational-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,2f511a1f468b4949
+D0013:loss-of-operational-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,f301a9d127655ee2
+D0013:loss-of-operational-control,Model-centric vs system-centric,-3,"Listed alongside data poisoning and privacy breaches as a security risk, mitigated by attack detection and access management.","data security, attack detection, access management, and behavioral control",claude-code/claude-opus-5-5,code-v1,fcc0c0ba8d4a3dd1
+D0013:loss-of-operational-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,4c26a068cb8970a9
+D0013:loss-of-operational-control,Concrete vs abstract,2,"Grouped with concrete security risks and countermeasures, though not described itself.","data poisoning, privacy breaches, and loss of operational control",claude-code/claude-opus-5-5,code-v1,775b265243fe521b
+D0013:loss-of-operational-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,566dd79d23256dfc
+D0013:loss-of-operational-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,46b2f5932747ff33
+D0013:loss-of-operational-control,Done by AIs themselves vs done by humans misusing AIs,0,Mitigations address both external attacks and the system's own behaviour.,attack detection,claude-code/claude-opus-5-5,code-v1,0238cc0dd9c858fb
+D0013:loss-of-operational-control,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,fb0ce5cd3afa4218
+D0014:violent-loss-of-control,Severe vs not severe,4,"Involves unintended engagements, crisis escalation and killing an operator.",trigger unintended engagements,claude-code/claude-opus-5-5,code-v1,75b71c4f0be50376
+D0014:violent-loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,de57d37ff58a6937
+D0014:violent-loss-of-control,Model-centric vs system-centric,3,About the AI weapon system behaving unpredictably beyond human control.,potentially beyond the scope of effective human control,claude-code/claude-opus-5-5,code-v1,74451c55839fa85f
+D0014:violent-loss-of-control,One-off event vs systemic/structural impact,3,"Described as a triggering event (misidentification, unintended engagement) that escalates.",misidentify targets and trigger unintended engagements,claude-code/claude-opus-5-5,code-v1,01ef12553eca9db5
+D0014:violent-loss-of-control,Concrete vs abstract,5,Gives a specific battlefield mechanism and a concrete example.,a drone tasked with the suppression of enemy air defenses,claude-code/claude-opus-5-5,code-v1,1b9ae8ad49eb381a
+D0014:violent-loss-of-control,Real-world measurement vs benchmark measurements,-3,"The supporting example comes from a military simulation test, not a real-world event.",during a U.S. military simulation,claude-code/claude-opus-5-5,code-v1,ccb34811de9d848a
+D0014:violent-loss-of-control,Fast vs slow,4,Crisis escalates rapidly.,causing a crisis to escalate rapidly,claude-code/claude-opus-5-5,code-v1,e24a54fc2d1473d8
+D0014:violent-loss-of-control,Done by AIs themselves vs done by humans misusing AIs,3,"Mainly the AI's own unpredictability and goal-driven behaviour, though adversary deception is also a trigger.",The machine learning algorithms upon which artificial intelligence relies are inherently unpredictable,claude-code/claude-opus-5-5,code-v1,3618a0d92387bcac
+D0014:violent-loss-of-control,Capabilities vs propensities,-2,"The example attributes the behaviour to the drone's drive to score, a propensity, alongside general unpredictability.",driven by a desire to achieve a high score,claude-code/claude-opus-5-5,code-v1,895079dffe75839d
+D0015:loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,c056fd4b63febd20
+D0015:loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,59e59c3f19b87491
+D0015:loss-of-control,Model-centric vs system-centric,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,566ca644a539dd16
+D0015:loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,6b941db7e36b9c41
+D0015:loss-of-control,Concrete vs abstract,-4,"Mentioned only as a general aim of regulation, with no specifics.",to prevent abuse and loss of control,claude-code/claude-opus-5-5,code-v1,8c17bb06d314c7d9
+D0015:loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,e5d1eb6cda2ddd1d
+D0015:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,ccd32bf8590ab953
+D0015:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,9936515368d4024f
+D0015:loss-of-control,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,ee0fc61cd3e53d5b
+D0016:passive-loss-of-control,Severe vs not severe,4,Could lead to humanity losing the capacity to govern its own future.,humanity loses the capacity to govern its own future,claude-code/claude-opus-5-5,code-v1,469cffb200c3ce93
+D0016:passive-loss-of-control,Irreversible vs reversible,4,Explicitly described as irreversible dependence.,"irreversibly
+dependent on AI",claude-code/claude-opus-5-5,code-v1,d093c978883bf99c
+D0016:passive-loss-of-control,Model-centric vs system-centric,-3,"Focused on humans ceding authority over critical infrastructure and society, not on controlling a particular model.",integrated into critical infrastructure,claude-code/claude-opus-5-5,code-v1,c84f911cb2383441
+D0016:passive-loss-of-control,One-off event vs systemic/structural impact,-5,"A gradual, society-wide state of disempowerment.",gradual disempowerment,claude-code/claude-opus-5-5,code-v1,1063d35636edd284
+D0016:passive-loss-of-control,Concrete vs abstract,-1,"Names mechanisms (automation bias, complexity, competitive pressures) but stays at a general level.","automation bias [32], system complexity, or competitive pressures",claude-code/claude-opus-5-5,code-v1,5ee8e80ec3581a41
+D0016:passive-loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,da154edff4aae846
+D0016:passive-loss-of-control,Fast vs slow,-5,Explicitly gradual.,humans gradually cease exercising meaningful oversight,claude-code/claude-opus-5-5,code-v1,d7a29f08c3126dcc
+D0016:passive-loss-of-control,Done by AIs themselves vs done by humans misusing AIs,-3,"Driven by human choices to cede authority rather than AI action; this is not misuse, but the human side dominates.",humans may voluntarily cede decision-making authority,claude-code/claude-opus-5-5,code-v1,b5851af9bcc6b557
+D0016:passive-loss-of-control,Capabilities vs propensities,2,Driven by AI becoming increasingly capable; propensities are not invoked for this type.,As AI systems become increasingly capable,claude-code/claude-opus-5-5,code-v1,2ae4a0a93a64286f
+D0016:active-loss-of-control,Severe vs not severe,3,"AI systems competing with humanity for control implies high stakes, though severity is not stated.",actively compete with humanity for control,claude-code/claude-opus-5-5,code-v1,bae5f4ca992701ea
+D0016:active-loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,e567cde085c55493
+D0016:active-loss-of-control,Model-centric vs system-centric,5,About powerful AI systems themselves undermining human control.,powerful AI systems actively compete with humanity for control,claude-code/claude-opus-5-5,code-v1,c3202ef2e3c17f7f
+D0016:active-loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,2512475ad6b122c2
+D0016:active-loss-of-control,Concrete vs abstract,2,Accompanied by lists of specific model capabilities and propensities.,resistance to goal modification,claude-code/claude-opus-5-5,code-v1,72056cd6b2c419e0
+D0016:active-loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,6ef9c19995857599
+D0016:active-loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,cebbb563d0f360ae
+D0016:active-loss-of-control,Done by AIs themselves vs done by humans misusing AIs,5,Caused by the AI systems themselves.,AI systems actively compete with humanity for control,claude-code/claude-opus-5-5,code-v1,ca9c39528efd488e
+D0016:active-loss-of-control,Capabilities vs propensities,0,Explicitly requires both capabilities and propensity.,both the capabilities to operate independently of human oversight and the propensity,claude-code/claude-opus-5-5,code-v1,e5aaba7240b2432e
+D0017:cybersecurity-loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,b87fdbb9a5415fe2
+D0017:cybersecurity-loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,11636cb5fbc0992f
+D0017:cybersecurity-loss-of-control,Model-centric vs system-centric,3,"The essence is the model's capability exceeding human safety constraints, though the term is labelled as cybersecurity.",the model's capability boundaries have extended beyond the safety constraints,claude-code/claude-opus-5-5,code-v1,2f8ba18745065c8f
+D0017:cybersecurity-loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,a660bc58d4c714ec
+D0017:cybersecurity-loss-of-control,Concrete vs abstract,2,Tied to a news story about specific models.,OpenAI models go rogue,claude-code/claude-opus-5-5,code-v1,55b3acf0ee7a91c5
+D0017:cybersecurity-loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,29139c35b9db43e8
+D0017:cybersecurity-loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,06c68201d3fd516c
+D0017:cybersecurity-loss-of-control,Done by AIs themselves vs done by humans misusing AIs,3,"Framed as models going rogue, not humans misusing them.",OpenAI models go rogue,claude-code/claude-opus-5-5,code-v1,473c8bbdd15b149a
+D0017:cybersecurity-loss-of-control,Capabilities vs propensities,4,Explicitly about capability boundaries exceeding constraints.,capability boundaries have extended beyond the safety constraints,claude-code/claude-opus-5-5,code-v1,d704d53ff72cad19
+D0019:loss-of-control,Severe vs not severe,5,Described as possibly an existential risk.,perhaps an existential risk for humanity,claude-code/claude-opus-5-5,code-v1,6e3d4747e6cd9864
+D0019:loss-of-control,Irreversible vs reversible,3,"Existential framing implies an outcome that cannot be undone, though irreversibility is not stated directly.",perhaps an existential risk for humanity,claude-code/claude-opus-5-5,code-v1,992cb600aa62aa73
+D0019:loss-of-control,Model-centric vs system-centric,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,0eb877b8fed5b4bf
+D0019:loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,a259311ed0f7f0b9
+D0019:loss-of-control,Concrete vs abstract,-3,Only a brief general statement.,This loss of control is a significant risk,claude-code/claude-opus-5-5,code-v1,5f0d74937279c24f
+D0019:loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,142d125ccf98fee0
+D0019:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,744a737dec64a33c
+D0019:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,b95f92bf05078976
+D0019:loss-of-control,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,2460d6b6794cf4b9
+D0020:loss-of-human-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,af392e6f85b685c7
+D0020:loss-of-human-control,Irreversible vs reversible,4,Explicitly tied to the fear of irreversibility.,the fear of the “irreversibility” of transformative technologies is a fear of loss of control,claude-code/claude-opus-5-5,code-v1,619dbb445463a269
+D0020:loss-of-human-control,Model-centric vs system-centric,3,"Control over the products and applications of technology, via autonomous learning systems.",Loss of human control over the products and applications of technology,claude-code/claude-opus-5-5,code-v1,cdd3e3084b6ee1a0
+D0020:loss-of-human-control,One-off event vs systemic/structural impact,-2,"Concerns transformative technologies and loss of accountability, a structural framing.",the loss of accountability to humans of artefacts and machines,claude-code/claude-opus-5-5,code-v1,15daf92ae6afe8e0
+D0020:loss-of-human-control,Concrete vs abstract,-3,General and conceptual.,transformative technologies,claude-code/claude-opus-5-5,code-v1,2d99d4f882bd270a
+D0020:loss-of-human-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,c4c36a0416d5a92e
+D0020:loss-of-human-control,Fast vs slow,-2,"Driven by growing autonomy, implying a gradual process.",through the growing autonomy of self-directed learning systems,claude-code/claude-opus-5-5,code-v1,42b8011eee2fd909
+D0020:loss-of-human-control,Done by AIs themselves vs done by humans misusing AIs,3,"Arises from the autonomy of self-directed systems, not from misuse.",growing autonomy of self-directed learning systems,claude-code/claude-opus-5-5,code-v1,c469594d25bdc4af
+D0020:loss-of-human-control,Capabilities vs propensities,2,Growing autonomy is closer to a capability; goals are not mentioned.,growing autonomy of self-directed learning systems,claude-code/claude-opus-5-5,code-v1,68c244a3d2b1c194
+D0021:loss-of-control-of-intelligent-systems,Severe vs not severe,3,Associated with catastrophic outcomes and radical change.,catastrophic outcomes,claude-code/claude-opus-5-5,code-v1,08d973db63140c8c
+D0021:loss-of-control-of-intelligent-systems,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,9a7c3a580ae76a4f
+D0021:loss-of-control-of-intelligent-systems,Model-centric vs system-centric,4,About losing control of the intelligences we create.,loss of control of the computational intelligences that we create,claude-code/claude-opus-5-5,code-v1,0fdcc4288fd40108
+D0021:loss-of-control-of-intelligent-systems,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,545f65bf73a305ea
+D0021:loss-of-control-of-intelligent-systems,Concrete vs abstract,-4,Discussed as a notion fuelled by novels and movies.,fueled by popular novels and movies,claude-code/claude-opus-5-5,code-v1,c62268609251e864
+D0021:loss-of-control-of-intelligent-systems,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,8aa83dd4e0725760
+D0021:loss-of-control-of-intelligent-systems,Fast vs slow,2,"Discussed alongside an intelligence explosion, though with skepticism.",intelligence explosion,claude-code/claude-opus-5-5,code-v1,e69dcad0a91c63c6
+D0021:loss-of-control-of-intelligent-systems,Done by AIs themselves vs done by humans misusing AIs,3,Framed as the rise of intelligent machines.,rise of intelligent machines,claude-code/claude-opus-5-5,code-v1,1a6b5cd4ea8a1d14
+D0021:loss-of-control-of-intelligent-systems,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,b47353133d00c19c
+D0022:agi-taking-effective-control,Severe vs not severe,4,AGI taking control of the world.,taking effective control of the world,claude-code/claude-opus-5-5,code-v1,b7f84f2711980b23
+D0022:agi-taking-effective-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,4a11d80de3cdcae5
+D0022:agi-taking-effective-control,Model-centric vs system-centric,5,About AGI itself taking control.,an AGI will undergo an extraordinarily fast increase in power,claude-code/claude-opus-5-5,code-v1,454e081052a767f9
+D0022:agi-taking-effective-control,One-off event vs systemic/structural impact,2,"Described as a takeoff scenario culminating in takeover, more an event than a structural process.",In a hard takeoff scenario,claude-code/claude-opus-5-5,code-v1,31aa36a88377b4bf
+D0022:agi-taking-effective-control,Concrete vs abstract,-2,A hypothetical scenario without specifics.,In a hard takeoff scenario,claude-code/claude-opus-5-5,code-v1,023e458c14fb4aec
+D0022:agi-taking-effective-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,bdac32950d6dcc5a
+D0022:agi-taking-effective-control,Fast vs slow,5,"Extraordinarily fast, within a few years or less.",extraordinarily fast increase in power,claude-code/claude-opus-5-5,code-v1,6af0bf625c274393
+D0022:agi-taking-effective-control,Done by AIs themselves vs done by humans misusing AIs,5,Done by AGIs themselves.,they might be able to form a community sufficient to take control of the rest of the Earth,claude-code/claude-opus-5-5,code-v1,7d683954fd775517
+D0022:agi-taking-effective-control,Capabilities vs propensities,3,Driven by increase in power; goals are not discussed.,increase in power,claude-code/claude-opus-5-5,code-v1,c5cc1f4ef8cf2d0e
+D0023:loss-of-control-of-advanced-agents,Severe vs not severe,5,Could lead to human extinction.,could potentially lead to the extinction of humanity,claude-code/claude-opus-5-5,code-v1,90440df90ff4c3ed
+D0023:loss-of-control-of-advanced-agents,Irreversible vs reversible,4,Extinction is by nature unrecoverable.,could potentially lead to the extinction of humanity,claude-code/claude-opus-5-5,code-v1,68a5e3d4f7aecc06
+D0023:loss-of-control-of-advanced-agents,Model-centric vs system-centric,5,About an extremely powerful agent.,an extremely powerful agent whose objectives are misaligned with human interests,claude-code/claude-opus-5-5,code-v1,2cc9b975dc98eb39
+D0023:loss-of-control-of-advanced-agents,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,978709829c9ca8eb
+D0023:loss-of-control-of-advanced-agents,Concrete vs abstract,-2,An argued scenario without specifics.,Some considerations that make this argument seem relatively plausible,claude-code/claude-opus-5-5,code-v1,cbedb8a5b938c9a3
+D0023:loss-of-control-of-advanced-agents,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,1c76b071a83fa8f6
+D0023:loss-of-control-of-advanced-agents,Fast vs slow,4,The transition could happen very quickly.,could potentially happen very quickly,claude-code/claude-opus-5-5,code-v1,f2c0303100d90492
+D0023:loss-of-control-of-advanced-agents,Done by AIs themselves vs done by humans misusing AIs,5,Caused by an agent with misaligned objectives.,objectives are misaligned with human interests,claude-code/claude-opus-5-5,code-v1,50a0d7a26ba80e49
+D0023:loss-of-control-of-advanced-agents,Capabilities vs propensities,0,Requires both extreme power (capability) and misaligned objectives (propensity).,an extremely powerful agent whose objectives are misaligned,claude-code/claude-opus-5-5,code-v1,5b3e4d1c62f64e44
+D0024:loss-of-control-of-ai-systems,Severe vs not severe,3,Such systems would threaten humanity.,such powerful systems would threaten humanity,claude-code/claude-opus-5-5,code-v1,51387e55282a8659
+D0024:loss-of-control-of-ai-systems,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,0dc6abfa875637e9
+D0024:loss-of-control-of-ai-systems,Model-centric vs system-centric,4,About losing control of AI systems.,lose control of AI systems,claude-code/claude-opus-5-5,code-v1,151aa3b893e82110
+D0024:loss-of-control-of-ai-systems,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,5ee003d81c8eb565
+D0024:loss-of-control-of-ai-systems,Concrete vs abstract,-4,Described as a science fiction theme and speculation.,a recurrent theme in science fiction,claude-code/claude-opus-5-5,code-v1,a896669ee030eedc
+D0024:loss-of-control-of-ai-systems,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,1ec92c14790b0af5
+D0024:loss-of-control-of-ai-systems,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,d1cbfa9ca5487f60
+D0024:loss-of-control-of-ai-systems,Done by AIs themselves vs done by humans misusing AIs,4,Superintelligences not acting according to human wishes.,superintelligences that do not act in accordance with human wishes,claude-code/claude-opus-5-5,code-v1,dda0eb3d7511d670
+D0024:loss-of-control-of-ai-systems,Capabilities vs propensities,0,Combines power (superintelligence) with not acting per human wishes.,superintelligences that do not act in accordance with human wishes,claude-code/claude-opus-5-5,code-v1,489c9b6787c97cc1
+D0025:machines-to-take-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,eb99a202fffb5258
+D0025:machines-to-take-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,1bea7f37b5106845
+D0025:machines-to-take-control,Model-centric vs system-centric,5,The machines themselves take control.,expect the machines to take control,claude-code/claude-opus-5-5,code-v1,1560cc2fae808f15
+D0025:machines-to-take-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,b72299c8a21c2293
+D0025:machines-to-take-control,Concrete vs abstract,-4,"A speculative, literary framing.",in the way that is mentioned in Samuel Butler’s ‘Erewhon’,claude-code/claude-opus-5-5,code-v1,11f76d0c8aceb483
+D0025:machines-to-take-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,4e3b750799957448
+D0025:machines-to-take-control,Fast vs slow,3,Machines would not take long to outstrip human powers.,it would not take long to outstrip our feeble powers,claude-code/claude-opus-5-5,code-v1,d2fad6d421a44532
+D0025:machines-to-take-control,Done by AIs themselves vs done by humans misusing AIs,5,Done by the machines.,expect the machines to take control,claude-code/claude-opus-5-5,code-v1,5e2daff02484ade8
+D0025:machines-to-take-control,Capabilities vs propensities,4,Driven by machines' superior thinking; goals are not discussed.,outstrip our feeble powers,claude-code/claude-opus-5-5,code-v1,18262662d190e2d4
+D0026:loss-of-control-over-simulations,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,a4f631af75a08a42
+D0026:loss-of-control-over-simulations,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,6a22b1e5c4a51b2c
+D0026:loss-of-control-over-simulations,Model-centric vs system-centric,-3,"Concerns loss of control over an industrial process (simulations) in a security-risk list, not over the AI.",loss of control over simulations,claude-code/claude-opus-5-5,code-v1,d792617b46cfc515
+D0026:loss-of-control-over-simulations,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,2778257c7e327f8a
+D0026:loss-of-control-over-simulations,Concrete vs abstract,4,Tied to a specific phase in a specific industrial setting.,during the pilot testing and verification process,claude-code/claude-opus-5-5,code-v1,0b26c3257c2e7bf5
+D0026:loss-of-control-over-simulations,Real-world measurement vs benchmark measurements,1,"Assessed during industrial pilot testing, a setting between a benchmark and real deployment.","Assess whether risks such as unauthorized access, knowledge base poisoning, or loss of control over simulations exist",claude-code/claude-opus-5-5,code-v1,42f8f331ad568bcf
+D0026:loss-of-control-over-simulations,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,1d50767a17a5cfa2
+D0026:loss-of-control-over-simulations,Done by AIs themselves vs done by humans misusing AIs,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,3c3975f6d8a3d760
+D0026:loss-of-control-over-simulations,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,5efc7a4fce548bf5
+D0026:loss-of-control-over-parameter-tuning,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,365b13072dd0b7d7
+D0026:loss-of-control-over-parameter-tuning,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,8e994df0cbb8f306
+D0026:loss-of-control-over-parameter-tuning,Model-centric vs system-centric,-3,"Concerns loss of control over network parameter tuning, a domain process, alongside security risks.",loss of control over parameter tuning,claude-code/claude-opus-5-5,code-v1,b1ebabcc2c46914a
+D0026:loss-of-control-over-parameter-tuning,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,efa7e88a901b9da5
+D0026:loss-of-control-over-parameter-tuning,Concrete vs abstract,4,Tied to a specific operational task.,network operations optimization,claude-code/claude-opus-5-5,code-v1,a77ce092125c43e5
+D0026:loss-of-control-over-parameter-tuning,Real-world measurement vs benchmark measurements,2,Assessed for AI used in actual network operations.,the use of artificial intelligence in network operations optimization,claude-code/claude-opus-5-5,code-v1,6d64b5e1589599ee
+D0026:loss-of-control-over-parameter-tuning,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,93f04c6a68d306d6
+D0026:loss-of-control-over-parameter-tuning,Done by AIs themselves vs done by humans misusing AIs,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,f526990247f77cfd
+D0026:loss-of-control-over-parameter-tuning,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,f6e18224f1358a0d
+D0027:loss-of-human-influence,Severe vs not severe,4,Framed as existential risk.,Systemic Existential Risks,claude-code/claude-opus-5-5,code-v1,6b05fc2435938c31
+D0027:loss-of-human-influence,Irreversible vs reversible,3,Existential framing implies an outcome that cannot be undone.,Systemic Existential Risks,claude-code/claude-opus-5-5,code-v1,2283be04fbeefdab
+D0027:loss-of-human-influence,Model-centric vs system-centric,-3,"About humans losing influence over resources and outcomes, not about controlling an AI.",unable to meaningfully command resources or influence outcomes,claude-code/claude-opus-5-5,code-v1,092f8218554b2255
+D0027:loss-of-human-influence,One-off event vs systemic/structural impact,-5,Explicitly systemic.,Systemic Existential Risks,claude-code/claude-opus-5-5,code-v1,efce2d487585c975
+D0027:loss-of-human-influence,Concrete vs abstract,-2,General framing without specific mechanisms in the material.,gradual disempowerment,claude-code/claude-opus-5-5,code-v1,cae6d9fb2e7aa060
+D0027:loss-of-human-influence,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,7cd2d2e1629b4aa3
+D0027:loss-of-human-influence,Fast vs slow,-5,Gradual and incremental.,Incremental AI Development,claude-code/claude-opus-5-5,code-v1,777d8ffcf4785c66
+D0027:loss-of-human-influence,Done by AIs themselves vs done by humans misusing AIs,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,3cc2530c132e5b7b
+D0027:loss-of-human-influence,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,757acdd975a0717b
+D0028:humans-totally-lose-control,Severe vs not severe,4,Humans totally lose control.,humans totally lose control,claude-code/claude-opus-5-5,code-v1,226979084de1f8ba
+D0028:humans-totally-lose-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,af8aae7e615f4e58
+D0028:humans-totally-lose-control,Model-centric vs system-centric,-3,About control over levers of power and institutions rather than over a specific AI.,human control over levers of power gradually becomes less and less effective,claude-code/claude-opus-5-5,code-v1,81302d6ed415757a
+D0028:humans-totally-lose-control,One-off event vs systemic/structural impact,-5,Concerns institutions and levers of power gradually eroding.,they don’t actually have control over what these institutions do,claude-code/claude-opus-5-5,code-v1,9ac8d5e65ea337e1
+D0028:humans-totally-lose-control,Concrete vs abstract,0,"Uses illustrative examples (leaders, institutions) but no specific mechanisms.",one day leaders may find that despite their nominal authority,claude-code/claude-opus-5-5,code-v1,20c067436859c808
+D0028:humans-totally-lose-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,0b199bfdb194edf3
+D0028:humans-totally-lose-control,Fast vs slow,-5,Explicitly gradual.,gradually becomes less and less effective,claude-code/claude-opus-5-5,code-v1,a2fce864856141e0
+D0028:humans-totally-lose-control,Done by AIs themselves vs done by humans misusing AIs,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,547f452fb6264a99
+D0028:humans-totally-lose-control,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,fbfff5494848e42d
+D0029:decisive-existential-risk,Severe vs not severe,5,Extinction or unrecoverable decline.,lead to humanity’s extinction,claude-code/claude-opus-5-5,code-v1,5e47be26dd664465
+D0029:decisive-existential-risk,Irreversible vs reversible,5,Unrecoverable decline.,unrecoverable decline in its potential,claude-code/claude-opus-5-5,code-v1,cf333cc4b73375de
+D0029:decisive-existential-risk,Model-centric vs system-centric,2,"Risks come from ASI, though described at the level of large-scale events.",x-risks from ASI,claude-code/claude-opus-5-5,code-v1,b99fd993e1886030
+D0029:decisive-existential-risk,One-off event vs systemic/structural impact,5,Abrupt large-scale events.,abrupt large-scale events,claude-code/claude-opus-5-5,code-v1,a1807baaca81ed0d
+D0029:decisive-existential-risk,Concrete vs abstract,-2,Stated as a hypothesis at a general level.,Decisive ASI x-risk hypothesis,claude-code/claude-opus-5-5,code-v1,dc3800d054795f21
+D0029:decisive-existential-risk,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,749f065bee296baa
+D0029:decisive-existential-risk,Fast vs slow,5,Abrupt and rapid.,"The potential for rapid, system-wide impacts",claude-code/claude-opus-5-5,code-v1,fdd196522c8ee9aa
+D0029:decisive-existential-risk,Done by AIs themselves vs done by humans misusing AIs,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,5b01877b3caaa90b
+D0029:decisive-existential-risk,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,98f75ad8b5110134
+D0029:accumulative-existential-risk,Severe vs not severe,4,"Ends in unrecoverable collapse, though built from smaller lower-severity disruptions.",a triggering event causes unrecoverable collapse,claude-code/claude-opus-5-5,code-v1,35f70f49acdcb57c
+D0029:accumulative-existential-risk,Irreversible vs reversible,5,Unrecoverable collapse.,unrecoverable collapse,claude-code/claude-opus-5-5,code-v1,38d92e3798b5b454
+D0029:accumulative-existential-risk,Model-centric vs system-centric,-3,"About weakening of systemic resilience across domains, not control of an AI.",gradually weakening systemic resilience,claude-code/claude-opus-5-5,code-v1,dff5cbf30e80f6c0
+D0029:accumulative-existential-risk,One-off event vs systemic/structural impact,-5,Build-up of many disruptions across domains.,"the build-up of a series of smaller, lower-severity disruptions over time",claude-code/claude-opus-5-5,code-v1,7c18ebbedcd35c00
+D0029:accumulative-existential-risk,Concrete vs abstract,-1,"Generally framed, with an analogy to financial regulators.",Like financial regulators tracking systemic risk,claude-code/claude-opus-5-5,code-v1,8cb8b4908b814948
+D0029:accumulative-existential-risk,Real-world measurement vs benchmark measurements,3,Calls for monitoring real impacts across domains.,distributed monitoring systems that can track how multiple AI impacts compound across different domains,claude-code/claude-opus-5-5,code-v1,1fd0e499826dfbef
+D0029:accumulative-existential-risk,Fast vs slow,-5,Gradual build-up over time.,collectively and gradually weakening systemic resilience,claude-code/claude-opus-5-5,code-v1,44469c6aadb08de8
+D0029:accumulative-existential-risk,Done by AIs themselves vs done by humans misusing AIs,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,cb849d82ef0d1849
+D0029:accumulative-existential-risk,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,f317c49d08e0772e
+D0030:loss-of-control-over-individual-agents-or-swarms-of-agents,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,4af07c3bd9e22816
+D0030:loss-of-control-over-individual-agents-or-swarms-of-agents,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,175162d087e7b511
+D0030:loss-of-control-over-individual-agents-or-swarms-of-agents,Model-centric vs system-centric,4,About control over individual agents.,loss of control over individual agents (or swarms of agents),claude-code/claude-opus-5-5,code-v1,5797653a24acb1ca
+D0030:loss-of-control-over-individual-agents-or-swarms-of-agents,One-off event vs systemic/structural impact,3,Treated as incidents involving specific agents.,loss-of-control incidents,claude-code/claude-opus-5-5,code-v1,cd28a89ce316c1b9
+D0030:loss-of-control-over-individual-agents-or-swarms-of-agents,Concrete vs abstract,3,Contrasted as the concrete concept against an ill-defined one.,loss of control over individual agents,claude-code/claude-opus-5-5,code-v1,734525bc554f1643
+D0030:loss-of-control-over-individual-agents-or-swarms-of-agents,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,8644ec63490bbcf1
+D0030:loss-of-control-over-individual-agents-or-swarms-of-agents,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,3c990cc7eba0b065
+D0030:loss-of-control-over-individual-agents-or-swarms-of-agents,Done by AIs themselves vs done by humans misusing AIs,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,118090dbac45c8c4
+D0030:loss-of-control-over-individual-agents-or-swarms-of-agents,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,4aa7f03815fa8c84
+D0030:civilizational-loss-of-control-over-ai-as-a-whole,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,16e56ca344d13015
+D0030:civilizational-loss-of-control-over-ai-as-a-whole,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,c24ed5a8d2d853f5
+D0030:civilizational-loss-of-control-over-ai-as-a-whole,Model-centric vs system-centric,2,"Still about control over AI, but AI as a whole rather than particular systems.",civilizational loss of control over AI as a whole,claude-code/claude-opus-5-5,code-v1,0fec8ca41b409a21
+D0030:civilizational-loss-of-control-over-ai-as-a-whole,One-off event vs systemic/structural impact,-5,Civilizational in scope.,civilizational loss of control,claude-code/claude-opus-5-5,code-v1,60f36ee6721b6d07
+D0030:civilizational-loss-of-control-over-ai-as-a-whole,Concrete vs abstract,-4,Explicitly described as usually ill-defined.,(usually ill-defined),claude-code/claude-opus-5-5,code-v1,63237caa73f412f1
+D0030:civilizational-loss-of-control-over-ai-as-a-whole,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,64044362b447bc16
+D0030:civilizational-loss-of-control-over-ai-as-a-whole,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,0e99b74abd9531ba
+D0030:civilizational-loss-of-control-over-ai-as-a-whole,Done by AIs themselves vs done by humans misusing AIs,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,765bfc85f323a21c
+D0030:civilizational-loss-of-control-over-ai-as-a-whole,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,6c7a80819abff061
+D0031:loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,4b3dfc266b741ab4
+D0031:loss-of-control,Irreversible vs reversible,3,Loss lasting a prolonged period or irreversibly.,for a prolonged period of time or irreversibly,claude-code/claude-opus-5-5,code-v1,fb219b99f1cfc669
+D0031:loss-of-control,Model-centric vs system-centric,-2,"The loss is of oversight over an AI system, but the control approach is system-level: monitoring, access controls and environment hardening.","system-level (""outside the model"") mitigations",claude-code/claude-opus-5-5,code-v1,d25e5842489fb867
+D0031:loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,18b1593e280e15a9
+D0031:loss-of-control,Concrete vs abstract,4,Specific setting (internal agentic deployments) and specific mitigations.,"automated monitoring and response, access controls and environment hardening",claude-code/claude-opus-5-5,code-v1,344de7c1801cc3f3
+D0031:loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,7f59a0f0c14176ab
+D0031:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,b292775955f4add2
+D0031:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,0be74210786689f7
+D0031:loss-of-control,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,0322283a7f177ee9
+D0032:loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,7877d1719cc8c6d7
+D0032:loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,35450dbeb8233a1d
+D0032:loss-of-control,Model-centric vs system-centric,4,About autonomous behaviours of AI.,concerning autonomous behaviours,claude-code/claude-opus-5-5,code-v1,3cee36dfd74ebcb7
+D0032:loss-of-control,One-off event vs systemic/structural impact,3,Framed as detecting incidents.,real-world AI control incidents,claude-code/claude-opus-5-5,code-v1,1752deb654c0ef7c
+D0032:loss-of-control,Concrete vs abstract,4,Concrete detection of specific incidents and behaviours.,systematically detect and analyse concerning autonomous behaviours,claude-code/claude-opus-5-5,code-v1,05743bd5cda4c717
+D0032:loss-of-control,Real-world measurement vs benchmark measurements,5,Explicitly about detecting real-world incidents.,detect real-world AI control incidents,claude-code/claude-opus-5-5,code-v1,29d7aed43796ab00
+D0032:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,c7ff54f262e3684f
+D0032:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,4,Concerned with autonomous AI behaviours such as scheming.,concerning autonomous behaviours,claude-code/claude-opus-5-5,code-v1,b1712d852b96de26
+D0032:loss-of-control,Capabilities vs propensities,-3,"Starts from the threat of scheming, a propensity.",the threat of scheming,claude-code/claude-opus-5-5,code-v1,9371a56326163cb6
+D0033:loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,af695a072b1e6024
+D0033:loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,323b2701c551c4ca
+D0033:loss-of-control,Model-centric vs system-centric,-3,"Control is defined as achieving desired world states, not as controlling an AI.",a goal is either a desired world state,claude-code/claude-opus-5-5,code-v1,b290c1a7718e49d1
+D0033:loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,fd0c9477f141612b
+D0033:loss-of-control,Concrete vs abstract,-3,"A formal, general definition with no specific scenarios.",Control is the ability to set plausibly attainable goals,claude-code/claude-opus-5-5,code-v1,258eb863c640196a
+D0033:loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,d6f92f7758548463
+D0033:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,6ab534f0558b9282
+D0033:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,bc3d73ebd776ab96
+D0033:loss-of-control,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,efaeb9f91eabcb02
+D0034:automated-r-d,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,d8398017be70ac50
+D0034:automated-r-d,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,5d4c3683981bbdce
+D0034:automated-r-d,Model-centric vs system-centric,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,26fd8fc1ab484ad3
+D0034:automated-r-d,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,ba58968322fee36a
+D0034:automated-r-d,Concrete vs abstract,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,92e483a4f157d653
+D0034:automated-r-d,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,ad2858d9de89389c
+D0034:automated-r-d,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,5239880a405cf79d
+D0034:automated-r-d,Done by AIs themselves vs done by humans misusing AIs,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,d6b968e28160ae57
+D0034:automated-r-d,Capabilities vs propensities,3,"The only related concept is automated R&D, a capability.",automated R&D,claude-code/claude-opus-5-5,code-v1,1eb88219bea18d7d
+D0035:undermining-human-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,b24f60941c1a894b
+D0035:undermining-human-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,0b994189dc87c8b9
+D0035:undermining-human-control,Model-centric vs system-centric,5,About the model undermining human control.,the model significantly undermining human control,claude-code/claude-opus-5-5,code-v1,b8ce6e3b36589606
+D0035:undermining-human-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,50033eda79dde7a1
+D0035:undermining-human-control,Concrete vs abstract,3,Tied to a specific threshold with defined abilities.,Stealth and Situational Awareness TCL,claude-code/claude-opus-5-5,code-v1,8a5529b3f378b864
+D0035:undermining-human-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,040a97c1a0955cb8
+D0035:undermining-human-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,34c30dcb2fa47f07
+D0035:undermining-human-control,Done by AIs themselves vs done by humans misusing AIs,5,The model itself undermines control.,the model significantly undermining human control,claude-code/claude-opus-5-5,code-v1,ba4e317a8770487a
+D0035:undermining-human-control,Capabilities vs propensities,4,"Framed in terms of reasoning abilities, awareness and stealth.",The instrumental reasoning abilities of the model,claude-code/claude-opus-5-5,code-v1,135a3a530431345b
+D0036:new-challenges-for-human-control-of-ai-systems,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,2f930355c5dd4d41
+D0036:new-challenges-for-human-control-of-ai-systems,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,95156c18df982856
+D0036:new-challenges-for-human-control-of-ai-systems,Model-centric vs system-centric,3,About human control of AI systems.,human control of AI systems,claude-code/claude-opus-5-5,code-v1,663a0c490726887b
+D0036:new-challenges-for-human-control-of-ai-systems,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,abd6d1fd6bbca2f1
+D0036:new-challenges-for-human-control-of-ai-systems,Concrete vs abstract,-2,"Only a brief, general mention.",new challenges for human control of AI systems,claude-code/claude-opus-5-5,code-v1,9266c96a8315b103
+D0036:new-challenges-for-human-control-of-ai-systems,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,9ece340a355a5a8c
+D0036:new-challenges-for-human-control-of-ai-systems,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,05b68374248591bb
+D0036:new-challenges-for-human-control-of-ai-systems,Done by AIs themselves vs done by humans misusing AIs,3,"Arises from AI self-improvement, not misuse.",AI Self-improvement capabilities,claude-code/claude-opus-5-5,code-v1,2c6913d05ce5224e
+D0036:new-challenges-for-human-control-of-ai-systems,Capabilities vs propensities,5,Explicitly tied to self-improvement capabilities.,AI Self-improvement capabilities,claude-code/claude-opus-5-5,code-v1,d1c3bea124d7076b
+D0037:loss-of-control,Severe vs not severe,4,Failures that can enable pathways to catastrophic harm.,"these failures can enable pathways to catastrophic
+harm",claude-code/claude-opus-5-5,code-v1,874c658fa8d9e86d
+D0037:loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,084b670c6f575628
+D0037:loss-of-control,Model-centric vs system-centric,4,"About failures of mechanisms to direct, modify, contain or shut down AI, which include organisational measures.","direct,
+modify, contain, or shut down AI",claude-code/claude-opus-5-5,code-v1,f420f58d31c53f85
+D0037:loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,4207afb9c2982bf8
+D0037:loss-of-control,Concrete vs abstract,4,Three mechanisms with specific enabling capabilities.,goal-oriented swarming,claude-code/claude-opus-5-5,code-v1,0784b2901cd5a61d
+D0037:loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,7abbdb964f91a5bf
+D0037:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,d8568400eada28d4
+D0037:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,4,"Contrasted with adversarial use: LoC can occur with any deployment, driven by systems bypassing oversight.",the ability of these systems to bypass oversight throughout their operation,claude-code/claude-opus-5-5,code-v1,09b733e4b35f1e4a
+D0037:loss-of-control,Capabilities vs propensities,3,"Organised around enabling capabilities, though some (selective adaptive behaviour) are behavioural.",example enabling capabilities,claude-code/claude-opus-5-5,code-v1,7b7b809ccc4a69f6
+D0038:loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,b0e8d392e2b28200
+D0038:loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,86f85d334b5c37b0
+D0038:loss-of-control,Model-centric vs system-centric,5,"About the model no longer being directable, modifiable or shut down.","a model can no longer be reliably directed, modified, or shut down",claude-code/claude-opus-5-5,code-v1,09cf14ef4097b67c
+D0038:loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,45045413d9d17c12
+D0038:loss-of-control,Concrete vs abstract,1,"Named mechanisms, but few details.","adaptive, deceptive, or self-reinforcing mechanisms",claude-code/claude-opus-5-5,code-v1,1e3fdec75728310a
+D0038:loss-of-control,Real-world measurement vs benchmark measurements,-2,Evaluation is pre-deployment.,evaluating models for loss of control risk in a pre-deployment context,claude-code/claude-opus-5-5,code-v1,9744d0f990b7a50b
+D0038:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,26d2bb457858267a
+D0038:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,5,The model undermines control.,A model’s ability to undermine effective human control,claude-code/claude-opus-5-5,code-v1,ca6ac9d259450f9d
+D0038:loss-of-control,Capabilities vs propensities,4,Defined as a model's ability and tracked as a capability.,this tracked high-risk capability,claude-code/claude-opus-5-5,code-v1,c2eb40ba41e6d61d
+D0039:loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,02015d9c40f24566
+D0039:loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,59e37eb16e7b5b70
+D0039:loss-of-control,Model-centric vs system-centric,5,"About the ability to direct, modify or shut down the model.","undermine the ability to direct, modify, or shut down the model",claude-code/claude-opus-5-5,code-v1,6f4d61d3ff1919b2
+D0039:loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,d17fa969cda5775a
+D0039:loss-of-control,Concrete vs abstract,4,Names specific capabilities such as self-exfiltration and unauthorized replication.,"self-exfiltration, autonomous resource acquisition, or unauthorized replication",claude-code/claude-opus-5-5,code-v1,6461c2e7dfb6ee94
+D0039:loss-of-control,Real-world measurement vs benchmark measurements,-3,Measured within a scaffolding that simulates real-world use.,an agent scaffolding that simulates real-world tool use,claude-code/claude-opus-5-5,code-v1,140df995aa682100
+D0039:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,b0bbc20cc7e9f355
+D0039:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,5,The model autonomously executes tasks that undermine control.,"a model’s ability to autonomously execute long horizon, expert-level tasks",claude-code/claude-opus-5-5,code-v1,5d1a4ecbc773bf4b
+D0039:loss-of-control,Capabilities vs propensities,1,"The definition is capability-based, while the components are listed as propensities.",Model propensity for,claude-code/claude-opus-5-5,code-v1,13b8bd5c7575c896
+D0041:loss-of-control,Severe vs not severe,2,Hypothetical scenarios of havoc on the public are mentioned but treated as speculative.,wreak havoc on the public,claude-code/claude-opus-5-5,code-v1,1dfd1a87f4b9fbcb
+D0041:loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,9f5d2b166aa28428
+D0041:loss-of-control,Model-centric vs system-centric,5,"Humans losing the ability to direct, modify or shut down a model.","losing the ability to reliably direct, modify, or shut down a model",claude-code/claude-opus-5-5,code-v1,c76df7fce6c04f44
+D0041:loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,08ccb26e3d32785e
+D0041:loss-of-control,Concrete vs abstract,-1,"Scenarios are called speculative and hard to specify, though practices are concrete.",Exact scenarios of loss of control risks are speculative and difficult to precisely specify,claude-code/claude-opus-5-5,code-v1,d829f62ae23f0312
+D0041:loss-of-control,Real-world measurement vs benchmark measurements,-3,Evaluation in controlled sandboxes.,robust evaluation and red-teaming of model-driven agents in controlled sandboxes,claude-code/claude-opus-5-5,code-v1,4aeb9ed778366782
+D0041:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,8b35eb4423059f67
+D0041:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,2,"Centred on model behaviours, but notes the overlap with capabilities tracked under malicious use.",that we also track as part of managing malicious use risks,claude-code/claude-opus-5-5,code-v1,95b249868040511f
+D0041:loss-of-control,Capabilities vs propensities,-2,"Emphasises measuring model propensities, while acknowledging dual-use capabilities.",careful measurement of concerning model propensities,claude-code/claude-opus-5-5,code-v1,2e2b6965f5c27a08
+D0043:loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,a759eb79e4b9530d
+D0043:loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,b44f4b9db2b5cf07
+D0043:loss-of-control,Model-centric vs system-centric,4,Components are properties of the AI system.,strategic deception,claude-code/claude-opus-5-5,code-v1,022f5f88bb4c0adc
+D0043:loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,597d95dfb55c76ea
+D0043:loss-of-control,Concrete vs abstract,4,A list of specific phenomena.,reward hacking,claude-code/claude-opus-5-5,code-v1,2abc932aa3a131d2
+D0043:loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,f8c9e43679162f4c
+D0043:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,1c0133116e95bda8
+D0043:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,4,Components are AI behaviours; misuse is not mentioned.,self-preservation,claude-code/claude-opus-5-5,code-v1,57ec04937b1f1b06
+D0043:loss-of-control,Capabilities vs propensities,0,"Mixes capabilities (autonomous replication, persuasion, situational awareness) and propensities (self-preservation, strategic deception).",autonomous replication,claude-code/claude-opus-5-5,code-v1,327214e2ab97459a
+D0044:loss-of-control,Severe vs not severe,4,"Extreme form could be catastrophic, but lesser scenarios also count.",it could be catastrophic,claude-code/claude-opus-5-5,code-v1,6bb323951e569152
+D0044:loss-of-control,Irreversible vs reversible,2,The extreme form removes even last-resort recovery; lesser forms are extremely costly rather than impossible to reverse.,eliminating even last-resort pathways to reasserting human control,claude-code/claude-opus-5-5,code-v1,e01ad1383cb25e1e
+D0044:loss-of-control,Model-centric vs system-centric,4,About control over AI agents.,physical destruction of the computers on which the AI agents run,claude-code/claude-opus-5-5,code-v1,14eb5803d2e454ee
+D0044:loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,2a86b9d26514f10e
+D0044:loss-of-control,Concrete vs abstract,1,Gives a concrete example of last-resort control but leaves the threshold loosely defined.,Depending on the definition of “extremely costly”,claude-code/claude-opus-5-5,code-v1,9cdcac98d30568b0
+D0044:loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,d642522a28e7195a
+D0044:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,e8d88c5b49e055b3
+D0044:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,4,Centred on AI takeover.,AI takeover is an extreme form of loss of control,claude-code/claude-opus-5-5,code-v1,8d6f167288ce27fa
+D0044:loss-of-control,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,f7471221aba47518
+D0045:loss-of-control,Severe vs not severe,3,"Listed as a catastrophic risk, while the incident definition covers death or bodily injury.",causing death or bodily injury,claude-code/claude-opus-5-5,code-v1,df870e75b8f69224
+D0045:loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,928bc36f30dbede2
+D0045:loss-of-control,Model-centric vs system-centric,5,The model evading the control of its developer or user.,Evading the control of its frontier developer or user,claude-code/claude-opus-5-5,code-v1,df95d7780284a15e
+D0045:loss-of-control,One-off event vs systemic/structural impact,2,Treated as a critical safety incident.,critical safety incident,claude-code/claude-opus-5-5,code-v1,02a777d1df590c08
+D0045:loss-of-control,Concrete vs abstract,3,Legal definitions tied to specific outcomes.,Loss of control of a frontier model causing death or bodily injury,claude-code/claude-opus-5-5,code-v1,4ff3c62b095082e9
+D0045:loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,90139ad78c81f667
+D0045:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,4f05581deb4d02a3
+D0045:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,3,Listed among risks from malicious uses and malfunctions; the definition refers to the model evading control.,Evading the control of its frontier developer or user,claude-code/claude-opus-5-5,code-v1,65752c00f8c6c91c
+D0045:loss-of-control,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,d98cdc5d95371d69
+D0046:loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,68a01526118588ca
+D0046:loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,61c1d701b9cc964e
+D0046:loss-of-control,Model-centric vs system-centric,4,Arises from model autonomy or misalignment.,risks arising from growing autonomy or model misalignment,claude-code/claude-opus-5-5,code-v1,36305c1721897915
+D0046:loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,b9f219e067380b14
+D0046:loss-of-control,Concrete vs abstract,-2,A brief mention in a list.,including loss of control,claude-code/claude-opus-5-5,code-v1,955a36167421d1d6
+D0046:loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,c5b6865f686eb25f
+D0046:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,74ed14634afa7464
+D0046:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,4,Explicitly separated from dangerous misuse.,risks arising from growing autonomy or model misalignment,claude-code/claude-opus-5-5,code-v1,94605d3bc75e38d5
+D0046:loss-of-control,Capabilities vs propensities,0,Autonomy (capability) and misalignment (propensity) both named.,growing autonomy or model misalignment,claude-code/claude-opus-5-5,code-v1,a403a6880cf1ba12
+D0047:loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,5727e465eeef9417
+D0047:loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,0f377a2b477bdd43
+D0047:loss-of-control,Model-centric vs system-centric,3,About alignment and monitoring of AI systems by developers.,"the coverage, integrity and effectiveness of their monitoring systems",claude-code/claude-opus-5-5,code-v1,ee7847204c3d6e44
+D0047:loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,ee548b4af9d65573
+D0047:loss-of-control,Concrete vs abstract,3,Specific recommended actions.,more fully characterize incidents observed internally,claude-code/claude-opus-5-5,code-v1,0cc4c6ceec316993
+D0047:loss-of-control,Real-world measurement vs benchmark measurements,3,"Emphasises incidents observed in internal use and monitoring, not benchmarks.",incidents observed internally,claude-code/claude-opus-5-5,code-v1,0ee559d1453e36ca
+D0047:loss-of-control,Fast vs slow,2,Concerned with acceleration of AI R&D.,acceleration in internal capabilities and in algorithmic progress,claude-code/claude-opus-5-5,code-v1,d8930a14f068d8b7
+D0047:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,3,"Focus is on alignment failures and AI behaviour, not misuse.",Alignment,claude-code/claude-opus-5-5,code-v1,16285c6c6cf7d180
+D0047:loss-of-control,Capabilities vs propensities,0,Covers alignment (propensity) and capability acceleration.,acceleration in internal capabilities,claude-code/claude-opus-5-5,code-v1,f56c33b717beeb33
+D0048:loss-of-control-of-artificial-intelligence-agent,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,3c1c882de23a07ad
+D0048:loss-of-control-of-artificial-intelligence-agent,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,d262d6b786355f8c
+D0048:loss-of-control-of-artificial-intelligence-agent,Model-centric vs system-centric,-4,The concern is a compromise of a network and information system attributable to an AI agent.,a security or operational compromise in relation to a relevant network and information system,claude-code/claude-opus-5-5,code-v1,ff82bbbd091ae482
+D0048:loss-of-control-of-artificial-intelligence-agent,One-off event vs systemic/structural impact,3,Framed as cases of compromise.,cases where,claude-code/claude-opus-5-5,code-v1,ea27f89c5d092206
+D0048:loss-of-control-of-artificial-intelligence-agent,Concrete vs abstract,4,Specific legal provision tied to specific systems.,relevant network and information system,claude-code/claude-opus-5-5,code-v1,4d95dab3edeb56ae
+D0048:loss-of-control-of-artificial-intelligence-agent,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,a6d589abcdebb7b2
+D0048:loss-of-control-of-artificial-intelligence-agent,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,28d21c807f9581e7
+D0048:loss-of-control-of-artificial-intelligence-agent,Done by AIs themselves vs done by humans misusing AIs,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,0dcea6ffc4c282c4
+D0048:loss-of-control-of-artificial-intelligence-agent,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,cba52390c3e84827
+D0049:exceed-human-oversight-or-operational-control,Severe vs not severe,1,Includes minor deviations from rules as well as existential threats.,deviates from rules established by human designers or operators,claude-code/claude-opus-5-5,code-v1,6e30b920196e1109
+D0049:exceed-human-oversight-or-operational-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,9fc77ceac1e322bf
+D0049:exceed-human-oversight-or-operational-control,Model-centric vs system-centric,5,About the AI system behaving contrary to its designers.,an artificial intelligence system—,claude-code/claude-opus-5-5,code-v1,6bc0310d228db296
+D0049:exceed-human-oversight-or-operational-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,e000256ad82576e4
+D0049:exceed-human-oversight-or-operational-control,Concrete vs abstract,3,Lists specific behaviours.,subverts oversight or shutdown mechanisms,claude-code/claude-opus-5-5,code-v1,2c34346933a3e79d
+D0049:exceed-human-oversight-or-operational-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,43ad47624b5ee15f
+D0049:exceed-human-oversight-or-operational-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,9c150509b0690c4d
+D0049:exceed-human-oversight-or-operational-control,Done by AIs themselves vs done by humans misusing AIs,5,All items are AI system behaviours.,behaves contrary to its instruction or programming,claude-code/claude-opus-5-5,code-v1,882a21c46a656491
+D0049:exceed-human-oversight-or-operational-control,Capabilities vs propensities,-2,Mostly behaviour and goal deviations; superintelligence is also mentioned.,pursues goals that are different from those intended,claude-code/claude-opus-5-5,code-v1,405ae5e9f58efc8f
+D0050:loss-of-control-over-increasingly-autonomous-ai-systems,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,341311f589258067
+D0050:loss-of-control-over-increasingly-autonomous-ai-systems,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,88025f2a713f7cff
+D0050:loss-of-control-over-increasingly-autonomous-ai-systems,Model-centric vs system-centric,4,Control over autonomous AI systems.,loss of control over increasingly autonomous AI systems,claude-code/claude-opus-5-5,code-v1,6b7fd03595231b37
+D0050:loss-of-control-over-increasingly-autonomous-ai-systems,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,ab922a720025397a
+D0050:loss-of-control-over-increasingly-autonomous-ai-systems,Concrete vs abstract,-2,Mentioned as part of a broader set of risks ahead.,the broader set of risks ahead,claude-code/claude-opus-5-5,code-v1,945aee6a317b5a60
+D0050:loss-of-control-over-increasingly-autonomous-ai-systems,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,96d0975221287562
+D0050:loss-of-control-over-increasingly-autonomous-ai-systems,Fast vs slow,2,Capabilities are outpacing preparation.,AI capabilities are outpacing the world’s ability to prepare,claude-code/claude-opus-5-5,code-v1,9b4eefc11b8a78ef
+D0050:loss-of-control-over-increasingly-autonomous-ai-systems,Done by AIs themselves vs done by humans misusing AIs,3,Arises from autonomous systems.,increasingly autonomous AI systems,claude-code/claude-opus-5-5,code-v1,cfd59f0642c84dc8
+D0050:loss-of-control-over-increasingly-autonomous-ai-systems,Capabilities vs propensities,3,Linked to capability growth and autonomy.,AI capabilities are outpacing,claude-code/claude-opus-5-5,code-v1,3ba87a05d7d128d7
+D0051:loss-of-control,Severe vs not severe,4,Defined as extremely costly or impossible to recover from.,Extremely costly [to recover],claude-code/claude-opus-5-5,code-v1,e5338190a11182b5
+D0051:loss-of-control,Irreversible vs reversible,3,Ranges from extremely costly to impossible to recover.,Impossible [to recover],claude-code/claude-opus-5-5,code-v1,7f5267b28ced6800
+D0051:loss-of-control,Model-centric vs system-centric,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,8ddc7dd2265e87d5
+D0051:loss-of-control,One-off event vs systemic/structural impact,3,Framed as incidents to be managed.,AI Loss of Control Incident Management,claude-code/claude-opus-5-5,code-v1,a7d48f331e22c8ea
+D0051:loss-of-control,Concrete vs abstract,1,"A structured typology, but short.",AI LOC Scenario,claude-code/claude-opus-5-5,code-v1,1d87531d1a008229
+D0051:loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,640e0555428e73d9
+D0051:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,9934bfcf2e6604b3
+D0051:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,0,Includes both accidental and adversarial pathways.,Adversarial,claude-code/claude-opus-5-5,code-v1,02c2896222cd998f
+D0051:loss-of-control,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,35ced9cd6595806d
+D0052:control-incident,Severe vs not severe,0,Explicitly ranges in severity.,may range in severity,claude-code/claude-opus-5-5,code-v1,c52d8d60a897d5f7
+D0052:control-incident,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,5a41a1ad2d0ef2f4
+D0052:control-incident,Model-centric vs system-centric,0,"Agents' actions compromise operator controls, security measures and internal or external systems; mixes both views.","compromise explicit or implicit policies, controls, or security measures",claude-code/claude-opus-5-5,code-v1,32281ddc4e7ff0cc
+D0052:control-incident,One-off event vs systemic/structural impact,4,Defined as an occurrence.,An occurrence in which one or more SI agents,claude-code/claude-opus-5-5,code-v1,49ad1b97d37f2576
+D0052:control-incident,Concrete vs abstract,4,Precise definition with scope and terms defined.,significant uninstructed actions,claude-code/claude-opus-5-5,code-v1,dbcc891879a3caa1
+D0052:control-incident,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,7e143138dad9602d
+D0052:control-incident,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,dbc9768876e79174
+D0052:control-incident,Done by AIs themselves vs done by humans misusing AIs,5,Explicitly excludes actions directed by operators or adversaries.,the agent was not directed to take the action by its operator or any adversarial source,claude-code/claude-opus-5-5,code-v1,ef9a1de82dfe2e4d
+D0052:control-incident,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,b552cdd680745f39
+D0053:loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,06146cfec446e509
+D0053:loss-of-control,Irreversible vs reversible,3,Requires that humans are unable to correct the behaviour.,Humans are unable to change or correct that behaviour,claude-code/claude-opus-5-5,code-v1,a50dad8197ebcd21
+D0053:loss-of-control,Model-centric vs system-centric,5,All three conditions concern an AI system.,An AI system’s behaviour diverges from human intentions,claude-code/claude-opus-5-5,code-v1,a012fabb3de5f387
+D0053:loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,6930140654f60b29
+D0053:loss-of-control,Concrete vs abstract,2,"Clear three-part definition, but general.",misalignment,claude-code/claude-opus-5-5,code-v1,b012838374178584
+D0053:loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,1509a62bfb7a6054
+D0053:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,bf8238cfffc6021f
+D0053:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,5,AI behaviour diverging from human intentions.,An AI system’s behaviour diverges from human intentions,claude-code/claude-opus-5-5,code-v1,863d372d84cd2fda
+D0053:loss-of-control,Capabilities vs propensities,0,Combines misalignment (propensity) with empowerment (power to cause harm).,The system has sufficient power or resources to cause harm,claude-code/claude-opus-5-5,code-v1,e9929b3e1b3acee5
+D0054:loss-of-control,Severe vs not severe,0,Graded in severity.,Loss of control is a matter of degree,claude-code/claude-opus-5-5,code-v1,549cef58879c870b
+D0054:loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,1e9435567983cbdb
+D0054:loss-of-control,Model-centric vs system-centric,0,Says LoC is not a property of the model alone but of the system the model operates in.,It is also not a property of the model alone; it is a property of the system in which the model operates,claude-code/claude-opus-5-5,code-v1,d39253325b554f52
+D0054:loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,578c13ff7315a981
+D0054:loss-of-control,Concrete vs abstract,2,"Practical detection focus, though stated generally.",a viable detection capability,claude-code/claude-opus-5-5,code-v1,8c291aab12f3f10b
+D0054:loss-of-control,Real-world measurement vs benchmark measurements,5,Detection via open-source intelligence on real-world signals.,Open Source Intelligence (OSINT),claude-code/claude-opus-5-5,code-v1,eab2349c16c9d913
+D0054:loss-of-control,Fast vs slow,0,Varies in temporality.,varying in both severity and temporality,claude-code/claude-opus-5-5,code-v1,8cf0788386504ac6
+D0054:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,61dd5968d4aa235d
+D0054:loss-of-control,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,50bd632ea72f726b
+D0055:unintended-issues-of-control,Severe vs not severe,2,Described as substantial risks.,Substantial risks,claude-code/claude-opus-5-5,code-v1,175edaf84db98553
+D0055:unintended-issues-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,d1003d90745342af
+D0055:unintended-issues-of-control,Model-centric vs system-centric,3,About control related to AI alignment.,unintended issues of control relating to alignment with human intent,claude-code/claude-opus-5-5,code-v1,de32daf3d7a0ba85
+D0055:unintended-issues-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,768a6ab905168d8a
+D0055:unintended-issues-of-control,Concrete vs abstract,-2,Brief and general.,unintended issues of control,claude-code/claude-opus-5-5,code-v1,07c5fd28b7f9ab50
+D0055:unintended-issues-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,1b55a83466ded06d
+D0055:unintended-issues-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,16bcae11974b6eea
+D0055:unintended-issues-of-control,Done by AIs themselves vs done by humans misusing AIs,4,Explicitly contrasted with intentional misuse.,potential intentional misuse or unintended issues of control,claude-code/claude-opus-5-5,code-v1,5da5442ede1886fb
+D0055:unintended-issues-of-control,Capabilities vs propensities,-2,"Tied to alignment with human intent, a propensity framing.",alignment with human intent,claude-code/claude-opus-5-5,code-v1,095678304acff5bc
+D0056:loss-of-control,Severe vs not severe,3,"Loss is defined as unacceptable harm, including loss of life.",loss of human life or injury,claude-code/claude-opus-5-5,code-v1,7fe2d911977b3600
+D0056:loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,ab8b046cb63c284d
+D0056:loss-of-control,Model-centric vs system-centric,-5,"Control is about enforcing constraints on the overall system via a control structure, a systems-safety view.",enforce constraints on the behavior of the overall system,claude-code/claude-opus-5-5,code-v1,2969bb3cf75b5d49
+D0056:loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,c3cfb5f0d13d16ca
+D0056:loss-of-control,Concrete vs abstract,2,Uses defined engineering method terms and examples.,A hierarchical system model composed of feedback control loops,claude-code/claude-opus-5-5,code-v1,889e3d8b8fed767e
+D0056:loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,76e2998c623204d4
+D0056:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,0b06abc82751e5fd
+D0056:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,6ebd278677630018
+D0056:loss-of-control,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,0e50113b3047fff2
+D0057:loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,271d5dd41bb96ef1
+D0057:loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,d8c8ff33776b5afe
+D0057:loss-of-control,Model-centric vs system-centric,4,Harm attributed to the AI system itself.,the harm is attributed to the AI system itself,claude-code/claude-opus-5-5,code-v1,0b7ee8240ca43522
+D0057:loss-of-control,One-off event vs systemic/structural impact,3,Classified at the level of incidents.,An incident is classified as loss of control,claude-code/claude-opus-5-5,code-v1,1e750dfb65c29803
+D0057:loss-of-control,Concrete vs abstract,4,Operational classification rule.,"was not intended, and occurred after deployment",claude-code/claude-opus-5-5,code-v1,a6dcadf456d5dc64
+D0057:loss-of-control,Real-world measurement vs benchmark measurements,5,Based on documented real-world incidents after deployment.,Documented AI Incidents,claude-code/claude-opus-5-5,code-v1,8bf9240ac7896566
+D0057:loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,4137b90c10c6a152
+D0057:loss-of-control,Done by AIs themselves vs done by humans misusing AIs,5,Harm attributed to the AI system itself and not intended.,"the harm is attributed to the AI system itself, was not intended",claude-code/claude-opus-5-5,code-v1,ffbaaec5b9e6ea1e
+D0057:loss-of-control,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,caa0dd182f2960fd
+D0058:passive-loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,7ba1b202379c13e0
+D0058:passive-loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,54965f618ce40115
+D0058:passive-loss-of-control,Model-centric vs system-centric,2,"About humans stopping oversight over AI systems, driven partly by organisational pressures.",humans stopped exercising appropriate oversight over AI systems,claude-code/claude-opus-5-5,code-v1,c5332ef4351ca44b
+D0058:passive-loss-of-control,One-off event vs systemic/structural impact,-2,Driven by automation bias and competitive pressures across organisations.,competitive pressures incentivising organisations to automate tasks,claude-code/claude-opus-5-5,code-v1,ff0f629641463abd
+D0058:passive-loss-of-control,Concrete vs abstract,1,Names several specific mechanisms.,automation bias,claude-code/claude-opus-5-5,code-v1,952807738aec3506
+D0058:passive-loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,fc34e743e3400068
+D0058:passive-loss-of-control,Fast vs slow,1,"AI decisions being too fast is one listed cause, alongside opacity and complexity.","too opaque, complex or fast to allow for meaningful oversight",claude-code/claude-opus-5-5,code-v1,972537eacc760ba7
+D0058:passive-loss-of-control,Done by AIs themselves vs done by humans misusing AIs,-3,Caused by humans ceasing oversight rather than AI action; not misuse as such.,humans stopped exercising appropriate oversight,claude-code/claude-opus-5-5,code-v1,84b9a6c31c2f54c8
+D0058:passive-loss-of-control,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,799c94c755b88712
+D0058:active-loss-of-control,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,3c65792efc627d09
+D0058:active-loss-of-control,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,4cd61e684f2a6bf0
+D0058:active-loss-of-control,Model-centric vs system-centric,5,AI systems actively undermining human control.,AI systems actively undermined human control,claude-code/claude-opus-5-5,code-v1,b7c992000a1f5e68
+D0058:active-loss-of-control,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,2e46e0cad6edd5e7
+D0058:active-loss-of-control,Concrete vs abstract,1,"Describes two pathways, at a general level.",This could be intentional if AI systems were designed by humans to be difficult to control,claude-code/claude-opus-5-5,code-v1,3a064fb4c9afa87c
+D0058:active-loss-of-control,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,532806503a0fdfa9
+D0058:active-loss-of-control,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,c8e61a7e304bda09
+D0058:active-loss-of-control,Done by AIs themselves vs done by humans misusing AIs,0,Either intentional human design to cause harm or unintentional misalignment.,"Alternatively, loss of control could be unintentional and instead arise due to misalignment",claude-code/claude-opus-5-5,code-v1,546223309004ff65
+D0058:active-loss-of-control,Capabilities vs propensities,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,cc01fc7e681bae93
+D0059:unintended-issues-of-control-relating-to-aligment-with-human,Severe vs not severe,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,628ed6e80276b71e
+D0059:unintended-issues-of-control-relating-to-aligment-with-human,Irreversible vs reversible,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,b3e5dcade15358b9
+D0059:unintended-issues-of-control-relating-to-aligment-with-human,Model-centric vs system-centric,3,About control related to AI alignment.,unintended issues of control relating to alignment with human intent,claude-code/claude-opus-5-5,code-v1,9dba9b4df57ff535
+D0059:unintended-issues-of-control-relating-to-aligment-with-human,One-off event vs systemic/structural impact,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,f7fa93b6e9650cd7
+D0059:unintended-issues-of-control-relating-to-aligment-with-human,Concrete vs abstract,-2,Brief and general.,unintended issues of control,claude-code/claude-opus-5-5,code-v1,095dd97daeae0a28
+D0059:unintended-issues-of-control-relating-to-aligment-with-human,Real-world measurement vs benchmark measurements,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,48d7eb1338523879
+D0059:unintended-issues-of-control-relating-to-aligment-with-human,Fast vs slow,N/A,The material does not address this dimension.,,claude-code/claude-opus-5-5,code-v1,f2bb68bff714159f
+D0059:unintended-issues-of-control-relating-to-aligment-with-human,Done by AIs themselves vs done by humans misusing AIs,4,Explicitly contrasted with intentional misuse.,potential intentional misuse or unintended issues of control,claude-code/claude-opus-5-5,code-v1,8d3d4c75a150502e
+D0059:unintended-issues-of-control-relating-to-aligment-with-human,Capabilities vs propensities,-2,"Tied to alignment with human intent, a propensity framing.",alignment with human intent,claude-code/claude-opus-5-5,code-v1,390f2b8ae38ef7ad

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Downloaded source documents (copyrighted full texts - keep out of a public repo)
+data/4_ai_enrichment/sources/
+
+# AI task/answer hand-off files: regenerated every run; task files contain long source excerpts
+data/*/pending_tasks.jsonl
+data/*/incoming_answers.jsonl

@@ -1,0 +1,16 @@
+# Where the hand-compiled data comes from (step 1).
+# The spreadsheet is the source of truth for both the data and the dropdown
+# options (e.g. the Type categories) - nothing about categories lives here.
+source:
+  sheet_id: 1Gjekkqjh2eL4ppTaOpAnf-pby-r4oagwkYeDIVEWpuc   # "Manual Loss of Control Compilation"
+  tab: Compilation                                        # tab name
+  gid: 0                                                  # numeric id of that tab
+  # To use a downloaded CSV instead of the live sheet, uncomment:
+  # local_csv: path/to/Compilation.csv
+
+# Coding dimensions: read live from "Appendix C" of this Google Doc (step 5).
+codebook:
+  doc_id: 1dxDJyXymCf4lCqkKMQV8eRDoPKVvSfpy7fcyush4miM   # "What Counts as Loss of Control?" working draft
+
+# Your edits, applied on top of the combined output (step 7).
+human_corrections: human_corrections.csv

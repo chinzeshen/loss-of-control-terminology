@@ -2,3 +2,4 @@ pandas
 pyyaml
 anthropic
 pypdf
+kaleido

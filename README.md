@@ -53,6 +53,25 @@ Categories and dimensions are not built into the code. The document types come f
 the dimensions come from the codebook document, so adding a category or a dimension there is all it takes;
 the next run picks it up. AI answers are stored and reused, so a rerun only redoes what actually changed.
 
+### Corpus EDA report
+
+From the repository root, run:
+
+```bash
+python3 docs/make_corpus_eda.py
+```
+
+Open [the generated report](docs/corpus_eda_report.html) in a browser. The script uses Python 3 and
+the checked-in `data/7_final/documents.csv` and `data/7_final/terms.csv` tables. It needs no packages,
+API key, or network access. Rerun it after refreshing those tables to update the report. To keep a
+separate copy, pass `--output /path/to/report.html`.
+
+Start with corpus coverage and the document-level missingness map. Each row in the map links to
+its evidence entry. A blank extraction field is a place to review the source, and a no-term marker
+means the terminology field has a recorded response. Continue with wording frequency, document-type
+comparisons, phrase co-occurrence, and the score distributions. Each figure includes interpretation
+notes. See the [figure specification](docs/corpus_figure_spec.md) for counting rules and refresh guidance.
+
 ### Example plots
 
 The notebook (`app.ipynb`) has interactive 2D and 3D scatter plots. You pick any dimensions as the axes,

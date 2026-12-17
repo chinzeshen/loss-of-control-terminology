@@ -12,9 +12,24 @@ DATA = ROOT / "data/7_final"
 PLAIN = "loss of control"
 
 
+CODES_LONG = ROOT / "data/5_ai_coding/codes_long.csv"
+
+
 def read_table(name):
     with (DATA / name).open(encoding="utf-8-sig", newline="") as stream:
         return list(csv.DictReader(stream))
+
+
+def uncoded_pairs():
+    """(term_id, dimension) pairs the coding step has not scored yet (blank score, not N/A).
+
+    In the final table both "N/A" and "not coded yet" are blank; only the coding step's
+    long table tells them apart.
+    """
+    if not CODES_LONG.exists():
+        return set()
+    with CODES_LONG.open(encoding="utf-8-sig", newline="") as stream:
+        return {(r["term_id"], r["dimension"]) for r in csv.DictReader(stream) if not r["score"].strip()}
 
 
 def table(headers, rows, shades=None):
@@ -61,7 +76,7 @@ def section(number, title, figures, note):
     )
 
 
-def build_report(documents, terms):
+def build_report(documents, terms, uncoded=frozenset()):
     docs = {row["doc_id"]: row for row in documents}
     if len(docs) != len(documents) or len({r["term_id"] for r in terms}) != len(terms):
         raise ValueError("Duplicate document or term ID")
@@ -220,8 +235,8 @@ def build_report(documents, terms):
         "every observed pair to the documents where it occurs. A source with five formulations contributes "
         "ten pairs. Use the linked evidence to check whether a pair represents an explicit conceptual contrast."))
 
-    dimensions = list(terms[0])
-    dimensions = dimensions[dimensions.index("source_urls") + 1:dimensions.index("overridden_fields")]
+    # Dimensions are the "X vs Y" columns (the same rule as the notebook), wherever they sit.
+    dimensions = [column for column in (terms[0] if terms else {}) if " vs " in column]
     score_rows = []
     for dimension in dimensions:
         scores = Counter(float(r[dimension]) for r in terms if r[dimension].strip() not in ("", "N/A"))
@@ -229,18 +244,23 @@ def build_report(documents, terms):
             raise ValueError(f"Unexpected score for {dimension}")
         cells = [f'<td style="background:rgba(41,109,153,{0.40 * scores[value] / max(1, max(scores.values(), default=0)):.2f})">'
                  f'{scores[value]}</td>' for value in range(-5, 6)]
-        na = len(terms) - sum(scores.values())
+        blank = [r for r in terms if r[dimension].strip() in ("", "N/A")]
+        pending = sum((r["term_id"], dimension) in uncoded for r in blank)
+        na = len(blank) - pending
         score_rows.append(f'<tr><th scope="row">{escape(dimension)}</th>' + "".join(cells)
-                          + f'<td class="na">{na}</td><td>{sum(scores.values())}/{len(terms)}</td></tr>')
+                          + f'<td class="na">{na}</td><td>{pending}</td>'
+                          + f'<td>{sum(scores.values())}/{len(terms)}</td></tr>')
     headings = "".join(f'<th scope="col">{value:+d}</th>' if value else '<th scope="col">0</th>'
                        for value in range(-5, 6))
     figures.append(section(6, "Score distributions and coding coverage",
         '<div class="scroll"><table><thead><tr><th scope="col">Dimension</th>'
-        + headings + '<th scope="col" class="na">N/A</th><th scope="col">Scored</th></tr></thead><tbody>'
+        + headings + '<th scope="col" class="na">N/A</th><th scope="col">Not coded yet</th>'
+        '<th scope="col">Scored</th></tr></thead><tbody>'
         + "".join(score_rows) + "</tbody></table></div>",
         "Each score cell counts term records. Blue intensity compares bins within a row. "
-        "Zero means balanced or mixed. N/A includes blank score cells in the final terms table. "
-        "Check the scored denominator before comparing the shapes of the distributions."))
+        "Zero means balanced or mixed. N/A means the coder judged the dimension not applicable or not "
+        "addressed. Not coded yet counts terms still waiting for the AI coding step (for example, terms "
+        "from newly added documents). Check the scored denominator before comparing the shapes of the distributions."))
 
     evidence = []
     for key, row in docs.items():
@@ -289,12 +309,22 @@ footer {{font-size:.85rem;color:#495d6c}}
 </main></html>"""
 
 
+DEFAULT_OUTPUT = ROOT / "docs/corpus_eda_report.html"
+
+
+def write_report(output=DEFAULT_OUTPUT):
+    """Build the report from the final tables and write it. Also called by the pipeline's last step."""
+    output = Path(output)
+    output.write_text(build_report(read_table("documents.csv"), read_table("terms.csv"), uncoded_pairs()),
+                      encoding="utf-8")
+    return output
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", type=Path, default=ROOT / "docs/corpus_eda_report.html")
+    parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
     args = parser.parse_args()
-    args.output.write_text(build_report(read_table("documents.csv"), read_table("terms.csv")), encoding="utf-8")
-    print(args.output.resolve())
+    print(write_report(args.output).resolve())
 
 
 if __name__ == "__main__":

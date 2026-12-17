@@ -5,9 +5,21 @@ Options:
   --limit N   send at most N new Claude requests per AI step (for trying things out)
 """
 import argparse
+import importlib.util
 
 from . import (step1_read_sheet, step2_document_ids, step3_split_terms,
                step4_ai_enrichment, step5_ai_coding, step6_combine_and_correct)
+from .common import ROOT, info, step
+
+
+def update_corpus_report():
+    """Rewrite docs/corpus_eda_report.html from the final tables (script lives in docs/)."""
+    step("After step 7 · Update the corpus overview report")
+    spec = importlib.util.spec_from_file_location("make_corpus_eda", ROOT / "docs" / "make_corpus_eda.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    path = module.write_report()
+    info(f"written: {path.relative_to(ROOT)}")
 
 
 def main():
@@ -23,7 +35,8 @@ def main():
     enrich = step4_ai_enrichment.run(docs, limit=limit)
     coding, _ = step5_ai_coding.run(terms, docs, limit=limit)
     step6_combine_and_correct.run(docs, terms, enrich, coding)
-    print("\nDone. Use data/7_final/terms.csv for plots.")
+    update_corpus_report()
+    print("\nDone. Use data/7_final/terms.csv for plots; overview report: docs/corpus_eda_report.html")
 
 
 if __name__ == "__main__":

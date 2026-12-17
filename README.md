@@ -53,18 +53,13 @@ Categories and dimensions are not built into the code. The document types come f
 the dimensions come from the codebook document, so adding a category or a dimension there is all it takes;
 the next run picks it up. AI answers are stored and reused, so a rerun only redoes what actually changed.
 
-### Corpus EDA report
+### Corpus overview report
 
-From the repository root, run:
-
-```bash
-python3 docs/make_corpus_eda.py
-```
-
-Open [the generated report](docs/corpus_eda_report.html) in a browser. The script uses Python 3 and
-the checked-in `data/7_final/documents.csv` and `data/7_final/terms.csv` tables. It needs no packages,
-API key, or network access. Rerun it after refreshing those tables to update the report. To keep a
-separate copy, pass `--output /path/to/report.html`.
+Alongside the plots, the pipeline writes an exploratory overview of the whole collection,
+[`docs/corpus_eda_report.html`](docs/corpus_eda_report.html): which document types and jurisdictions are
+covered, where extracted evidence is still missing, which wordings recur and co-occur, and how the coding
+scores are distributed (with N/A and "not coded yet" shown separately from the scores). Every figure links
+back to an evidence register of the underlying documents.
 
 Start with corpus coverage and the document-level missingness map. Each row in the map links to
 its evidence entry. A blank extraction field is a place to review the source, and a no-term marker
@@ -119,6 +114,31 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 Then open `app.ipynb` (VS Code or Cursor: **Select Kernel → `.venv`**, then **Run All**).
 At the top of the notebook, `NA_AS_ZERO` chooses whether N/A scores are left out of plots (`False`) or drawn at 0 (`True`).
+
+### Corpus overview report
+
+Every pipeline run ends by rewriting `docs/corpus_eda_report.html` from the final tables. Open the file in a
+browser from your local copy (GitHub shows HTML files as source code). To rebuild only the report, or keep a
+copy from a particular snapshot:
+
+```bash
+python3 docs/make_corpus_eda.py
+```
+
+```bash
+python3 docs/make_corpus_eda.py --output /path/to/report.html
+```
+
+It uses only Python's standard library and the checked-in `data/7_final/` tables (plus
+`data/5_ai_coding/codes_long.csv` to tell N/A from "not coded yet"); no packages, API key or network needed.
+
+### README example pictures
+
+The two pictures above are redrawn from the current data with:
+
+```bash
+.venv/bin/python docs/make_readme_plots.py
+```
 
 ### Sources of truth
 
